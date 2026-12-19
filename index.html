@@ -34,10 +34,9 @@ a.card:hover{transform:translateY(-4px)}
   </section>
   <section class="grid" id="apps" aria-label="Apps">
     <!-- Rendered from apps.json by the script below. This list is the no-JavaScript fallback. -->
-    <a class="card glass" href="keyfob/"><img class="ic" src="keyfob/icon.svg" alt="" width="64" height="64"><span class="pill live">Live</span><h2>Keyfob</h2><p class="tag">Secrets client for Infisical</p></a>
-    <div class="card glass soon"><div class="ic" style="background:#12B886">W</div><span class="pill">Coming soon</span><h2>WeDo</h2></div>
-    <div class="card glass soon"><div class="ic" style="background:#FF8A3D">C</div><span class="pill">Coming soon</span><h2>ClassPilot</h2></div>
-    <div class="card glass soon"><div class="ic" style="background:#B14DFF">H</div><span class="pill">Coming soon</span><h2>HallHop</h2></div>
+    <a class="card glass" href="keyfob/"><img class="ic" src="keyfob/icon.svg" alt="" width="64" height="64"><h2>Keyfob</h2><p class="tag">Secrets client for Infisical</p></a>
+    <a class="card glass" href="https://classpilot.ca"><img class="ic" src="assets/icons/classpilot.png" alt="" width="64" height="64"><h2>ClassPilot</h2><p class="tag">Classroom dashboard and daily organizer for teachers, with local-first student privacy.</p></a>
+    <a class="card glass" href="https://hallhop.ca"><img class="ic" src="assets/icons/hallhop.png" alt="" width="64" height="64"><h2>HallHop</h2><p class="tag">Classroom hall pass station for iPad and Mac, with a real-time iPhone app for teachers.</p></a>
   </section>
 </main>
 <footer class="wrap"><p>&copy; Scott Woods-Fehr. Apps are independent and not affiliated with the products they work with.</p></footer>
@@ -54,8 +53,8 @@ fetch('apps.json').then(r=>r.json()).then(d=>{
     else{icon=document.createElement('div');icon.className='ic';icon.style.background=a.accent||'#667';icon.textContent=a.name[0];}
     const pill=document.createElement('span');pill.className='pill'+(live?' live':'');pill.textContent=live?'Live':'Coming soon';
     const h=document.createElement('h2');h.textContent=a.name;
-    const t=document.createElement('p');t.className='tag';t.textContent=live?a.tagline:a.blurb;
-    c.append(icon,pill,h,t);el.append(c);
+    const t=document.createElement('p');t.className='tag';t.textContent=a.tagline;
+    c.append(icon,h,t);el.append(c);
   }
 }).catch(()=>{});
 </script>
