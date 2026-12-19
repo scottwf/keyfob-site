@@ -27,6 +27,15 @@
       "url": "https://hallhop.ca",
       "icon": "assets/icons/hallhop.png",
       "accent": "#B14DFF"
+    },
+    {
+      "slug": "wedo",
+      "name": "WeDo",
+      "tagline": "A voice-first family chore board, a whiteboard or chalkboard on every phone, with no ads and no tracking.",
+      "status": "live",
+      "url": "/wedo/",
+      "icon": "assets/icons/wedo.png",
+      "accent": "#2E7D5B"
     }
   ]
 }
