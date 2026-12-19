@@ -4,7 +4,7 @@ Static site for `apps.woods-fehr.ca`. Plain HTML, CSS and JS: no build step, no 
 
 ## Preview
 ```
-python3 -m http.server 8080 --directory /Users/scott/orca/projects/keyfob/site
+python3 -m http.server 8080 --directory <path-to-site-folder>
 ```
 Open http://localhost:8080/ (serve over HTTP, not `file://`, because roadmap, changelog and the hub read JSON files).
 
