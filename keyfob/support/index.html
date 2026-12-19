@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Support | Keyfob</title>
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<div class="blob"></div>
+<header class="nav glass"><a class="brand" href="../"><img src="../icon.svg" alt="" width="28" height="28">Keyfob</a><span class="sp"></span><a class="l" href="../../">All apps</a></header>
+<main class="wrap"><article class="prose glass">
+<h1>Support</h1>
+<h2>Contact</h2>
+<p>For help, bug reports or ideas, open an issue on the <a href="https://github.com/scottwf/keyfob-site/issues">Keyfob support tracker</a> on GitHub. Please don't post secrets, server addresses or client IDs there.</p>
+<h2>Common questions</h2>
+<p><strong>Where do I get my server URL and machine identity?</strong> In Infisical, create a machine identity with Universal Auth, add it to your projects with a role that can read secrets, create a client secret, then paste the server address, client ID and client secret into Keyfob. The address must use https.</p>
+<p><strong>I lost my phone.</strong> Revoke that device's client secret in Infisical. Other devices are not affected. Use a separate machine identity for each device.</p>
+<p><strong>Face ID or Touch ID stopped working after I changed my face or fingerprints.</strong> Adding a new face or fingerprint invalidates the saved client secret on purpose. Disconnect and set Keyfob up again.</p>
+<p><strong>Can I try it without a server?</strong> Yes. Choose "Try the demo" on the setup screen to explore with made-up sample secrets.</p>
+<p><strong>Mac shortcut.</strong> The default is Option-Command-K. You can change it in Keyfob Settings.</p>
+</article></main>
+<footer class="wrap"><p>Keyfob is an independent app, not affiliated with Infisical.</p></footer>
+</body>
+</html>

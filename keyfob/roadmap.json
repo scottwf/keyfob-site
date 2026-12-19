@@ -1,0 +1,9 @@
+[
+  { "title": "Unlock, browse, search and copy", "status": "in-progress", "detail": "Face ID and Touch ID unlock, project, environment and folder browser, safe copy." },
+  { "title": "Mac menu bar app", "status": "planned", "detail": "Global shortcut, Touch ID unlock and a search-first popover." },
+  { "title": "Create and rename secrets and folders", "status": "planned", "detail": "Writes on both platforms, with change-approval policies handled." },
+  { "title": "Encrypted offline cache", "status": "planned", "detail": "Opt in per project, read-only offline, with a maximum age you choose." },
+  { "title": "iPad polish", "status": "planned", "detail": "Split view and keyboard shortcuts." },
+  { "title": "Widgets, Shortcuts and AutoFill", "status": "idea", "detail": "Unlock and search from a widget or Shortcut; a credential provider for AutoFill." },
+  { "title": "More than one server", "status": "idea", "detail": "Switch between several Infisical servers." }
+]

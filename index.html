@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Apps by Scott Woods-Fehr</title>
+<meta name="description" content="Small, focused apps for iPhone, iPad and Mac.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="keyfob/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+.hero{text-align:center;padding:84px 0 40px}
+.hero h1{font-size:clamp(2.2rem,6vw,3.8rem)}
+.hero p{color:var(--muted);font-size:1.15rem;max-width:560px;margin:0 auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px;padding:20px 0 40px}
+.card{display:flex;flex-direction:column;gap:10px;padding:24px;color:var(--text);text-decoration:none;transition:transform .25s ease,box-shadow .25s ease}
+a.card:hover{transform:translateY(-4px)}
+.card .ic{width:64px;height:64px;border-radius:15px;display:grid;place-items:center;font-size:1.7rem;font-weight:700;color:#fff;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.card img.ic{display:block}
+.card h2{font-size:1.3rem;margin:6px 0 0}
+.card .tag{color:var(--muted);font-size:.9rem;margin:0}
+.card .pill{align-self:flex-start}
+.card.soon{opacity:.78}
+@media(prefers-reduced-motion:reduce){.card{transition:none}a.card:hover{transform:none}}
+</style>
+</head>
+<body>
+<div class="blob"></div>
+<header class="nav glass"><a class="brand" href="./">Apps</a><span class="sp"></span><a class="l" href="keyfob/support/">Support</a><a class="l" href="keyfob/privacy/">Privacy</a></header>
+<main class="wrap">
+  <section class="hero">
+    <h1>Small apps, made carefully.</h1>
+    <p>Native apps for iPhone, iPad and Mac. No accounts, no tracking.</p>
+  </section>
+  <section class="grid" id="apps" aria-label="Apps">
+    <!-- Rendered from apps.json by the script below. This list is the no-JavaScript fallback. -->
+    <a class="card glass" href="keyfob/"><img class="ic" src="keyfob/icon.svg" alt="" width="64" height="64"><span class="pill live">Live</span><h2>Keyfob</h2><p class="tag">Secrets client for Infisical</p></a>
+    <div class="card glass soon"><div class="ic" style="background:#12B886">W</div><span class="pill">Coming soon</span><h2>WeDo</h2></div>
+    <div class="card glass soon"><div class="ic" style="background:#FF8A3D">C</div><span class="pill">Coming soon</span><h2>ClassPilot</h2></div>
+    <div class="card glass soon"><div class="ic" style="background:#B14DFF">H</div><span class="pill">Coming soon</span><h2>HallHop</h2></div>
+  </section>
+</main>
+<footer class="wrap"><p>&copy; Scott Woods-Fehr. Apps are independent and not affiliated with the products they work with.</p></footer>
+<script>
+fetch('apps.json').then(r=>r.json()).then(d=>{
+  const el=document.getElementById('apps'); el.textContent='';
+  for(const a of d.apps){
+    const live=a.status==='live';
+    const c=document.createElement(live?'a':'div');
+    c.className='card glass'+(live?'':' soon');
+    if(live) c.href=a.url||(a.slug+'/');
+    let icon;
+    if(a.icon){icon=document.createElement('img');icon.src=a.icon;icon.alt='';icon.width=icon.height=64;icon.className='ic';}
+    else{icon=document.createElement('div');icon.className='ic';icon.style.background=a.accent||'#667';icon.textContent=a.name[0];}
+    const pill=document.createElement('span');pill.className='pill'+(live?' live':'');pill.textContent=live?'Live':'Coming soon';
+    const h=document.createElement('h2');h.textContent=a.name;
+    const t=document.createElement('p');t.className='tag';t.textContent=live?a.tagline:a.blurb;
+    c.append(icon,pill,h,t);el.append(c);
+  }
+}).catch(()=>{});
+</script>
+</body>
+</html>

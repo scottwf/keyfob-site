@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+<radialGradient id="bg" cx="0.5" cy="0.42" r="0.75"><stop offset="0" stop-color="#164B5C"/><stop offset="0.65" stop-color="#0F3D4C"/><stop offset="1" stop-color="#0A2F3B"/></radialGradient>
+<linearGradient id="body" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#D3DBE3"/></linearGradient>
+<linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.5" stop-color="#B9C4CE"/><stop offset="1" stop-color="#8FA0AE"/></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.45" stop-color="#C3CDD6"/><stop offset="1" stop-color="#8FA0AE"/></linearGradient>
+<linearGradient id="blade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8FA0AE"/><stop offset="0.35" stop-color="#FFFFFF"/><stop offset="0.7" stop-color="#C9D2DA"/><stop offset="1" stop-color="#8FA0AE"/></linearGradient>
+<filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="14"/></filter>
+<filter id="tight" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2"/></filter>
+</defs>
+<rect width="1024" height="1024" fill="url(#bg)"/>
+<!-- soft shadow of the fob on the teal, kept inside the square -->
+<path d="M322 430A190 190 0 0 1 702 430V610A190 190 0 0 1 322 610Z" transform="translate(10 26)" fill="#000000" opacity="0.35" filter="url(#soft)"/>
+<!-- key ring, behind the fob -->
+<circle cx="512" cy="228" r="98" fill="none" stroke="#000000" stroke-opacity="0.25" stroke-width="22" transform="translate(4 8)" filter="url(#tight)"/>
+<circle cx="512" cy="226" r="98" fill="none" stroke="url(#metal)" stroke-width="20"/>
+<circle cx="512" cy="226" r="98" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="5" transform="translate(-3 -3)"/>
+<!-- key blade -->
+<path d="M474 770H550V890L538 918H486L474 890Z" fill="url(#blade)"/>
+<path d="M538 830L552 842V874L538 886Z" fill="#0F3D4C"/>
+<path d="M512 780V905" stroke="#8FA0AE" stroke-width="4" opacity="0.45"/>
+<path d="M480 780V892" stroke="#FFFFFF" stroke-width="3" opacity="0.6"/>
+<!-- fob body: rim, face, inner bevel line -->
+<path d="M322 430A190 190 0 0 1 702 430V610A190 190 0 0 1 322 610Z" fill="url(#rim)"/>
+<path d="M322 430A190 190 0 0 1 702 430V610A190 190 0 0 1 322 610Z" fill="url(#body)" transform="translate(512 520) scale(0.968 0.97) translate(-512 -520)"/>
+<path d="M322 430A190 190 0 0 1 702 430V610A190 190 0 0 1 322 610Z" fill="none" stroke="#8FA0AE" stroke-opacity="0.45" stroke-width="5" transform="translate(0 2) translate(512 520) scale(0.9 0.92) translate(-512 -520)"/>
+<path d="M322 430A190 190 0 0 1 702 430V610A190 190 0 0 1 322 610Z" fill="none" stroke="#FFFFFF" stroke-width="4" transform="translate(0 -1) translate(512 520) scale(0.9 0.92) translate(-512 -520)"/>
+<!-- ring hole, recessed, and the ring looping through it -->
+<circle cx="512" cy="336" r="42" fill="#B9C4CE"/>
+<circle cx="512" cy="338" r="38" fill="#0A2F3B"/>
+<circle cx="512" cy="338" r="38" fill="#0F3D4C" opacity="0.8"/>
+<path d="M514 322A98 98 0 0 0 600 262" fill="none" stroke="url(#metal)" stroke-width="18" stroke-linecap="round"/>
+<!-- fingerprint, recessed: light lower lip, dark upper edge, then the ink -->
+<g transform="translate(1.5 4)" opacity="1"><path d="M482 601V565A30 34.5 0 0 1 542 565V585" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round"/>
+<path d="M464 623V565A48 55.2 0 0 1 560 565V599" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round"/>
+<path d="M446 645V565A66 75.9 0 0 1 535.7 494.1" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round"/>
+<path d="M549.9 502.8A66 75.9 0 0 1 578 565V629" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round"/>
+<path d="M428 667V565A84 96.6 0 0 1 463.8 485.9" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round"/>
+<path d="M481.9 474.8A84 96.6 0 0 1 596 565V643" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round"/>
+<path d="M410 689V565A102 117.3 0 0 1 526.2 448.8" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round"/>
+<path d="M550.2 456.2A102 117.3 0 0 1 614 565V673" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round"/>
+<path d="M392 711V565A120 138.0 0 0 1 453.8 444.3" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round"/>
+<path d="M480.9 431.7A120 138.0 0 0 1 632 565V687" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round"/>
+<circle cx="512" cy="569" r="15" fill="#FFFFFF"/></g>
+<g transform="translate(-1 -2)" opacity="0.35"><path d="M482 601V565A30 34.5 0 0 1 542 565V585" fill="none" stroke="#0B2540" stroke-width="12" stroke-linecap="round"/>
+<path d="M464 623V565A48 55.2 0 0 1 560 565V599" fill="none" stroke="#0B2540" stroke-width="12" stroke-linecap="round"/>
+<path d="M446 645V565A66 75.9 0 0 1 535.7 494.1" fill="none" stroke="#0B2540" stroke-width="12" stroke-linecap="round"/>
+<path d="M549.9 502.8A66 75.9 0 0 1 578 565V629" fill="none" stroke="#0B2540" stroke-width="12" stroke-linecap="round"/>
+<path d="M428 667V565A84 96.6 0 0 1 463.8 485.9" fill="none" stroke="#0B2540" stroke-width="12" stroke-linecap="round"/>
+<path d="M481.9 474.8A84 96.6 0 0 1 596 565V643" fill="none" stroke="#0B2540" stroke-width="12" stroke-linecap="round"/>
+<path d="M410 689V565A102 117.3 0 0 1 526.2 448.8" fill="none" stroke="#0B2540" stroke-width="12" stroke-linecap="round"/>
+<path d="M550.2 456.2A102 117.3 0 0 1 614 565V673" fill="none" stroke="#0B2540" stroke-width="12" stroke-linecap="round"/>
+<path d="M392 711V565A120 138.0 0 0 1 453.8 444.3" fill="none" stroke="#0B2540" stroke-width="12" stroke-linecap="round"/>
+<path d="M480.9 431.7A120 138.0 0 0 1 632 565V687" fill="none" stroke="#0B2540" stroke-width="12" stroke-linecap="round"/>
+<circle cx="512" cy="569" r="15" fill="#0B2540"/></g>
+<path d="M482 601V565A30 34.5 0 0 1 542 565V585" fill="none" stroke="#2B5FD9" stroke-width="11" stroke-linecap="round"/>
+<path d="M464 623V565A48 55.2 0 0 1 560 565V599" fill="none" stroke="#1B3A8A" stroke-width="11" stroke-linecap="round"/>
+<path d="M446 645V565A66 75.9 0 0 1 535.7 494.1" fill="none" stroke="#2B5FD9" stroke-width="11" stroke-linecap="round"/>
+<path d="M549.9 502.8A66 75.9 0 0 1 578 565V629" fill="none" stroke="#2B5FD9" stroke-width="11" stroke-linecap="round"/>
+<path d="M428 667V565A84 96.6 0 0 1 463.8 485.9" fill="none" stroke="#1B3A8A" stroke-width="11" stroke-linecap="round"/>
+<path d="M481.9 474.8A84 96.6 0 0 1 596 565V643" fill="none" stroke="#1B3A8A" stroke-width="11" stroke-linecap="round"/>
+<path d="M410 689V565A102 117.3 0 0 1 526.2 448.8" fill="none" stroke="#2B5FD9" stroke-width="11" stroke-linecap="round"/>
+<path d="M550.2 456.2A102 117.3 0 0 1 614 565V673" fill="none" stroke="#2B5FD9" stroke-width="11" stroke-linecap="round"/>
+<path d="M392 711V565A120 138.0 0 0 1 453.8 444.3" fill="none" stroke="#1B3A8A" stroke-width="11" stroke-linecap="round"/>
+<path d="M480.9 431.7A120 138.0 0 0 1 632 565V687" fill="none" stroke="#1B3A8A" stroke-width="11" stroke-linecap="round"/>
+<circle cx="512" cy="569" r="14" fill="#2B5FD9"/>
+</svg>

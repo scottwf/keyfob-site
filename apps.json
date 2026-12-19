@@ -1,0 +1,9 @@
+{
+  "domain": "apps.woods-fehr.ca",
+  "apps": [
+    { "slug": "keyfob", "name": "Keyfob", "tagline": "Secrets client for Infisical", "blurb": "Unlock with Face ID or Touch ID, then search and copy your secrets from iPhone, iPad and the Mac menu bar.", "status": "live", "icon": "keyfob/icon.svg", "accent": "#2B5FD9" },
+    { "slug": "wedo", "name": "WeDo", "tagline": "Coming soon", "blurb": "Shared to-dos for the household.", "status": "soon", "accent": "#12B886" },
+    { "slug": "classpilot", "name": "ClassPilot", "tagline": "Coming soon", "blurb": "Planning and scheduling for teachers.", "status": "soon", "accent": "#FF8A3D" },
+    { "slug": "hallhop", "name": "HallHop", "tagline": "Coming soon", "blurb": "Simple hall passes for the classroom.", "status": "soon", "accent": "#B14DFF" }
+  ]
+}

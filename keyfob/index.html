@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Keyfob: Secrets client for Infisical</title>
+<meta name="description" content="Keyfob unlocks with Face ID or Touch ID, then lets you search and copy secrets from your self-hosted Infisical on iPhone, iPad and the Mac menu bar.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#2B5FD9">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="keyfob.css">
+</head>
+<body>
+<div class="blob"></div>
+<header class="nav glass">
+  <a class="brand" href="./"><img src="icon.svg" alt="" width="28" height="28">Keyfob</a>
+  <span class="sp"></span>
+  <a class="l hide-s" href="#features">Features</a>
+  <a class="l hide-s" href="#roadmap">Roadmap</a>
+  <a class="l hide-s" href="#changelog">Changelog</a>
+  <a class="l" href="../">All apps</a>
+</header>
+
+<main>
+<section class="wrap hero">
+  <div class="hero-text">
+    <img class="hero-icon" src="icon.svg" alt="Keyfob app icon" width="96" height="96">
+    <h1>Your secrets, one glance away.</h1>
+    <p class="lead">Keyfob is a secrets client for Infisical. Unlock with Face ID or Touch ID, search, and copy. On iPhone, iPad and the Mac menu bar.</p>
+    <div class="cta">
+      <a class="btn primary" aria-disabled="true">Coming to the App Store</a>
+      <a class="btn" href="#features">See features</a>
+    </div>
+    <p class="fine">Planned as a one-time purchase. No accounts. No tracking.</p>
+  </div>
+  <div class="demo-mac" id="mac" aria-label="Animation: the Keyfob menu bar popover unlocks with Touch ID, searches for a secret and copies it" role="img">
+    <div class="desk">
+      <div class="menubar"><span class="apple">&#63743;</span><b>Finder</b><span class="mi">File</span><span class="mi">Edit</span><span class="sp"></span><span class="kh" id="mkh"><svg viewBox="0 0 100 100" width="14" height="14"><path d="M4 50A46 46 0 1 1 96 50A46 46 0 1 1 4 50ZM41.5 48.5A12 12 0 1 1 58.5 48.5L63 74H37Z" fill="currentColor" fill-rule="evenodd"/></svg></span><span class="mi">Fri 9:41</span></div>
+      <div class="pop glass" id="pop" data-state="closed">
+        <div class="lock">
+          <div class="fp" id="fp"><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M14 20a10 10 0 0 1 20 0M10 26c0-9 6-16 14-16s14 7 14 16M18 40c-2-4-3-8-3-13a9 9 0 0 1 18 0c0 3 0 6 1 9M24 38c-1-4-1-7-1-11M30 42c-2-2-3-5-4-8"/></svg><i class="ring"></i></div>
+          <p>Touch ID to unlock</p>
+        </div>
+        <div class="main">
+          <div class="search"><svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M13 13l4 4"/></svg><span id="q"></span><u class="caret"></u></div>
+          <ul class="res" id="res"></ul>
+          <div class="hint"><span><kbd>&#8629;</kbd> copy value</span><span><kbd>&#8984;&#8629;</kbd> copy name</span><span><kbd>&#8984;N</kbd> new</span></div>
+        </div>
+        <div class="toast" id="toast">Copied. Clears in 60 s</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="phone-sec">
+  <div class="split">
+    <div class="demo-phone" aria-label="Animation: the Keyfob iPhone app unlocks with Face ID and shows a list of secrets" role="img">
+      <div class="phone" id="phone">
+        <div class="island"></div>
+        <div class="screen" data-state="locked">
+          <div class="fid" id="fid"><svg viewBox="0 0 48 48" width="54" height="54" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 16V9a3 3 0 0 1 3-3h7M32 6h7a3 3 0 0 1 3 3v7M42 32v7a3 3 0 0 1-3 3h-7M16 42H9a3 3 0 0 1-3-3v-7M17 19v4M31 19v4M24 19v8h-2M17 32c4 3 10 3 14 0"/></svg><p>Face ID</p></div>
+          <div class="list">
+            <div class="ttl">Secrets</div>
+            <div class="seg"><span class="on">prod</span><span>staging</span><span>dev</span></div>
+            <div class="s2"><svg viewBox="0 0 20 20" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M13 13l4 4"/></svg>Search</div>
+            <ul id="rows"></ul>
+          </div>
+          <div class="tabbar glass"><span class="on">Secrets</span><span>Folders</span><span>Settings</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="split-text">
+      <h2>Built for your phone, made for glass.</h2>
+      <p>Keyfob follows Apple's current design language: native materials, glass tab bars and standard controls. Values stay hidden until you tap to reveal, and hide again after 30 seconds.</p>
+      <p>Copies stay on this device, skip Universal Clipboard and are cleared after 60 seconds.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="features">
+  <h2 class="sec">Everything you need, nothing you don't.</h2>
+  <div class="feats">
+    <article class="glass f"><span class="ico">&#9679;</span><h3>Face ID and Touch ID unlock</h3><p>The client secret lives in the Keychain behind biometrics. It is not just a screen in front of the app.</p></article>
+    <article class="glass f"><span class="ico">&#8981;</span><h3>Search and copy</h3><p>Fuzzy search across projects, environments and folders. One key to copy the value, another for the name.</p></article>
+    <article class="glass f"><span class="ico">+</span><h3>Create secrets</h3><p>Add a secret or a folder without opening a browser. Folders with approval policies are handled.</p></article>
+    <article class="glass f"><span class="ico">&#9099;</span><h3>Mac menu bar</h3><p>A global shortcut opens a search-first popover and starts Touch ID right away. Copied values stay out of clipboard managers.</p></article>
+    <article class="glass f"><span class="ico">&#9729;</span><h3>Offline encrypted cache</h3><p>Opt in per project. Encrypted with AES-GCM, read-only offline, and it expires after the age you choose.</p></article>
+    <article class="glass f"><span class="ico">&#10005;</span><h3>No delete permission</h3><p>Each device's identity can read, create and edit, but not delete. A slip can't wipe a secret.</p></article>
+    <article class="glass f"><span class="ico">&#9881;</span><h3>Per-device machine identity</h3><p>Every device signs in as its own Infisical machine identity. Lose a phone and you revoke that one identity.</p></article>
+    <article class="glass f"><span class="ico">&#9850;</span><h3>Easy setup</h3><p>Paste your server URL and machine identity, test the connection, done. Pair a new device from the Mac without retyping the URL.</p></article>
+  </div>
+</section>
+
+<section class="wrap" id="roadmap">
+  <h2 class="sec">Roadmap</h2>
+  <ol class="road" id="road"><li class="glass">Loading roadmap...</li></ol>
+</section>
+
+<section class="wrap" id="changelog">
+  <h2 class="sec">Changelog</h2>
+  <div id="log" class="log"><div class="glass entry">Loading changelog...</div></div>
+</section>
+
+<section class="wrap">
+  <div class="glass notice">
+    <p><strong>Keyfob is an independent app and is not affiliated with, endorsed by or sponsored by Infisical.</strong> Infisical is a trademark of its respective owner and is named here only to describe what Keyfob works with.</p>
+  </div>
+</section>
+</main>
+
+<footer class="wrap">
+  <p><a href="support/">Support</a> &middot; <a href="privacy/">Privacy</a> &middot; <a href="../">All apps</a></p>
+  <p>Privacy: Data Not Collected. &copy; Scott Woods-Fehr</p>
+</footer>
+<script src="keyfob.js"></script>
+</body>
+</html>
