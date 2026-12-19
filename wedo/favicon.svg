@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- WeDo app icon: whiteboard with marker check mark. Full-bleed square, no alpha, no rounded corners. -->
+  <rect width="1024" height="1024" fill="#FBFBF8"/>
+  <rect x="48" y="48" width="928" height="928" fill="none" stroke="#C9CFD4" stroke-width="14"/>
+  <!-- faint board rules -->
+  <path d="M150 805 C380 797 640 812 874 802" fill="none" stroke="#C9CFD4" stroke-width="10" stroke-linecap="round"/>
+  <!-- marker check mark, red -->
+  <path d="M215 540 C275 585 335 660 385 745 C470 560 610 360 835 215" fill="none" stroke="#C62828" stroke-width="96" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- blue underline scribble -->
+  <path d="M230 880 C400 858 620 892 800 868" fill="none" stroke="#1565C0" stroke-width="30" stroke-linecap="round"/>
+  <!-- green and purple dots, family colours -->
+  <circle cx="800" cy="600" r="34" fill="#2E7D32"/>
+  <circle cx="885" cy="600" r="34" fill="#7B1FA2"/>
+</svg>
