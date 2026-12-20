@@ -11,7 +11,7 @@ a{color:var(--blue);text-underline-offset:3px}
 a:focus-visible,.btn:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 .wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
 .nav{display:flex;align-items:center;gap:1.25rem;padding:.9rem 1.25rem;border-bottom:2px solid var(--line);flex-wrap:wrap}
-.brand img{border-radius:8px}.brand{display:flex;align-items:center;gap:.6rem;font:1.6rem "Permanent Marker",cursive;color:var(--ink);text-decoration:none}
+.brand{display:flex;align-items:center;gap:.6rem;font:1.6rem "Permanent Marker",cursive;color:var(--ink);text-decoration:none}
 .nav .sp{flex:1}.nav a.l{color:var(--ink);font-family:"Caveat",cursive;font-size:1.5rem;font-weight:600;text-decoration:none}
 .nav a.l:hover{text-decoration:underline}
 h1,h2,h3{font-family:"Permanent Marker",cursive;font-weight:400;line-height:1.2;margin:0 0 .6rem}
@@ -48,3 +48,7 @@ footer a{color:var(--faint)}
 @media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:1.5rem}}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 section.wrap+section.wrap{margin-top:2rem}
+
+/* Brand images carry their own rounded corners: no extra radius, border or shadow box around them. */
+img.badge,figure img.badge{border:0;border-radius:0;box-shadow:none;background:none}
+.board{background:none;border:0;box-shadow:none;padding:0}
