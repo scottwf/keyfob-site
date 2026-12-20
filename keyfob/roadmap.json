@@ -65,6 +65,16 @@
     "detail": "Follows the system, or pick one."
   },
   {
+    "title": "Edit secrets and many environments at once",
+    "status": "done",
+    "detail": "Edit name, value and comment behind Face ID; save one secret to several environments with per-environment results."
+  },
+  {
+    "title": "A real Mac window",
+    "status": "done",
+    "detail": "Dock and menu bar by default: a normal window plus the quick menu bar popover."
+  },
+  {
     "title": "App Store release",
     "status": "planned",
     "detail": "Review notes, screenshots and a public listing. Free for now."

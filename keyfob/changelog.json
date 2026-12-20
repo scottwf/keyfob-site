@@ -1,5 +1,18 @@
 [
   {
+    "version": "1.0 (13)",
+    "date": "2026-12-20",
+    "title": "Edit secrets, many environments, a real Mac window",
+    "notes": [
+      "Edit a secret: name, value and comment, from the secret screen, the list menu (Edit…) or ⌘E. Keyfob asks for Face ID or Touch ID before it shows the current value, and asks you to confirm a rename or a delete.",
+      "Environments are now chips in the new and edit screens. One save can add or update a secret in Development, Staging and Production together, in the same folder, with a clear result for each. If one fails, you can retry just that one.",
+      "If a value differs between environments Keyfob tells you, and \"Use this value in all selected\" is explicit. Unticking an environment offers to delete the secret there, with a confirmation.",
+      "A \"+\" button on every screen: New secret, New folder, Add server. ⌘N makes a new secret on Mac and iPad. Tapping a coloured environment tag in a list filters to it.",
+      "Mac: Keyfob now opens a normal window as well as the menu bar icon (Dock and menu bar is the new default). Closing the window keeps it running; the Dock icon brings it back. Anyone who already chose another mode keeps it.",
+      "If the machine identity can only read, the message now says it needs Editor or Developer access in Infisical."
+    ]
+  },
+  {
     "version": "1.0 (11)",
     "date": "2026-12-20",
     "title": "Sign in once, use everywhere (optional)",
