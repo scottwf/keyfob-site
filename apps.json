@@ -36,6 +36,15 @@
       "url": "/wedo/",
       "icon": "assets/icons/wedo.png",
       "accent": "#2E7D5B"
+    },
+    {
+      "slug": "tapout",
+      "name": "TapInDipOut",
+      "tagline": "Quietly signal when you're ready to leave an event — nobody knows until your group hits the threshold.",
+      "status": "live",
+      "url": "/tapout/",
+      "icon": "assets/icons/tapout.png",
+      "accent": "#F59E0B"
     }
   ]
 }
