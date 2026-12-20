@@ -1,3 +1,96 @@
 [
-  { "version": "0.0.1", "date": "2026-12-19", "title": "Project started", "notes": ["Plan, icon concepts and this website. Nothing is released yet."] }
+  {
+    "version": "1.0 (9)",
+    "date": "2026-12-20",
+    "title": "Mac menu bar polish",
+    "notes": [
+      "A one-time hint pointing at the menu bar icon, and a Show in Dock option in the icon's menu.",
+      "Unlock happens inside the popover, then the window opens in front of other apps.",
+      "Optional screenshots and screen recording of Keyfob (off by default).",
+      "Your Mac password can open Keyfob as well as Touch ID."
+    ]
+  },
+  {
+    "version": "1.0 (8)",
+    "date": "2026-12-20",
+    "title": "A friendlier main page and welcome",
+    "notes": [
+      "Opens straight onto your project, with every secret in one list and coloured tags for the environments it exists in.",
+      "Filter by environment; search sits at the bottom on iPhone.",
+      "A welcome screen, then a step-by-step setup that checks your server first.",
+      "Fixed the Add server screen closing by itself and the Stats bar layout."
+    ]
+  },
+  {
+    "version": "1.0 (7)",
+    "date": "2026-12-20",
+    "title": "Several servers, Shortcuts and a widget",
+    "notes": [
+      "Add, rename and switch between several Infisical servers.",
+      "Shortcuts action to copy a secret after Face ID, and one to open search.",
+      "A widget of recently used secret names (never values) and a search control.",
+      "Search across every project from one screen."
+    ]
+  },
+  {
+    "version": "1.0 (6)",
+    "date": "2026-12-19",
+    "title": "Pair a phone from your Mac",
+    "notes": [
+      "On the Mac, show a code that carries only your server's address; scan it on iPhone or iPad.",
+      "Each device still has its own client ID and secret.",
+      "Help and feedback links in Settings."
+    ]
+  },
+  {
+    "version": "1.0 (5)",
+    "date": "2026-12-19",
+    "title": "Appearance and recently used",
+    "notes": [
+      "Light, dark or system appearance on iPhone and iPad.",
+      "Recently used secrets at the top of a folder.",
+      "Polish for History and Stats."
+    ]
+  },
+  {
+    "version": "1.0 (4)",
+    "date": "2026-12-19",
+    "title": "First Mac TestFlight build",
+    "notes": [
+      "The Mac menu bar app with a global shortcut and Touch ID unlock.",
+      "Choose where it lives: menu bar, Dock, or both.",
+      "Light, dark or system appearance."
+    ]
+  },
+  {
+    "version": "1.0 (3)",
+    "date": "2026-12-19",
+    "title": "Locking fixed, history and stats",
+    "notes": [
+      "Locking and unlocking behave: one Face ID prompt per unlock.",
+      "A setting for how long Keyfob waits before locking when you leave the app.",
+      "History of secrets you viewed or copied (names only, encrypted, you can turn it off or clear it) and a Stats tab.",
+      "Full keyboard navigation and a shortcuts cheat sheet (⌘/)."
+    ]
+  },
+  {
+    "version": "1.0 (2)",
+    "date": "2026-12-19",
+    "title": "iPad and shortcuts",
+    "notes": [
+      "iPad split view with a sidebar.",
+      "Keyboard shortcuts on iPad.",
+      "A fix for Keyfob asking for Face ID more than once."
+    ]
+  },
+  {
+    "version": "1.0 (1)",
+    "date": "2026-12-19",
+    "title": "First TestFlight build: iPhone",
+    "notes": [
+      "Unlock with Face ID, browse projects and environments, search and copy.",
+      "Create and rename secrets and folders.",
+      "A demo mode with sample data, no server needed."
+    ]
+  }
 ]

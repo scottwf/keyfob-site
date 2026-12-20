@@ -1,9 +1,77 @@
 [
-  { "title": "Unlock, browse, search and copy", "status": "in-progress", "detail": "Face ID and Touch ID unlock, project, environment and folder browser, safe copy." },
-  { "title": "Mac menu bar app", "status": "planned", "detail": "Global shortcut, Touch ID unlock and a search-first popover." },
-  { "title": "Create and rename secrets and folders", "status": "planned", "detail": "Writes on both platforms, with change-approval policies handled." },
-  { "title": "Encrypted offline cache", "status": "planned", "detail": "Opt in per project, read-only offline, with a maximum age you choose." },
-  { "title": "iPad polish", "status": "planned", "detail": "Split view and keyboard shortcuts." },
-  { "title": "Widgets, Shortcuts and AutoFill", "status": "idea", "detail": "Unlock and search from a widget or Shortcut; a credential provider for AutoFill." },
-  { "title": "More than one server", "status": "idea", "detail": "Switch between several Infisical servers." }
+  {
+    "title": "iPhone, iPad and Mac apps",
+    "status": "done",
+    "detail": "One app on all three, in TestFlight beta and free for now."
+  },
+  {
+    "title": "Face ID and Touch ID unlock",
+    "status": "done",
+    "detail": "Your machine identity's secret stays in the device Keychain and opens only when you do."
+  },
+  {
+    "title": "Search and safe copy",
+    "status": "done",
+    "detail": "Find a secret fast; copied values expire from the clipboard and stay out of clipboard managers on the Mac."
+  },
+  {
+    "title": "Create and rename secrets and folders",
+    "status": "done",
+    "detail": "Writes on both platforms, with change approval policies handled."
+  },
+  {
+    "title": "History and stats",
+    "status": "done",
+    "detail": "A private, encrypted log of names you used (never values) and counts per environment."
+  },
+  {
+    "title": "Encrypted offline cache",
+    "status": "done",
+    "detail": "Opt in per environment; read-only when the server can't be reached."
+  },
+  {
+    "title": "iPad split view and keyboard shortcuts",
+    "status": "done",
+    "detail": "Sidebar, arrow keys, search and copy from the keyboard."
+  },
+  {
+    "title": "Mac menu bar app with global shortcut",
+    "status": "done",
+    "detail": "A search-first popover opened with a shortcut; menu bar only by default, Dock optional."
+  },
+  {
+    "title": "Pair a phone from your Mac",
+    "status": "done",
+    "detail": "A code that carries only the server address. Each device keeps its own sign-in."
+  },
+  {
+    "title": "More than one server",
+    "status": "done",
+    "detail": "Switch between several Infisical servers, each with its own secret, offline copy and history."
+  },
+  {
+    "title": "Shortcuts, widget and control",
+    "status": "done",
+    "detail": "Copy a secret from Shortcuts after Face ID; a widget of recently used secret names (never values); a search control."
+  },
+  {
+    "title": "Light, dark and system appearance",
+    "status": "done",
+    "detail": "Follows the system, or pick one."
+  },
+  {
+    "title": "App Store release",
+    "status": "planned",
+    "detail": "Review notes, screenshots and a public listing. Free for now."
+  },
+  {
+    "title": "AutoFill credential provider",
+    "status": "planned",
+    "detail": "Fill passwords and keys from Keyfob into other apps and websites."
+  },
+  {
+    "title": "More polish from TestFlight feedback",
+    "status": "in-progress",
+    "detail": "Every build is shaped by what testers report."
+  }
 ]
