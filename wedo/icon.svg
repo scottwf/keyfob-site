@@ -1,14 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
-  <!-- WeDo app icon: whiteboard with marker check mark. Full-bleed square, no alpha, no rounded corners. -->
-  <rect width="1024" height="1024" fill="#FBFBF8"/>
-  <rect x="48" y="48" width="928" height="928" fill="none" stroke="#C9CFD4" stroke-width="14"/>
-  <!-- faint board rules -->
-  <path d="M150 805 C380 797 640 812 874 802" fill="none" stroke="#C9CFD4" stroke-width="10" stroke-linecap="round"/>
-  <!-- marker check mark, red -->
-  <path d="M215 540 C275 585 335 660 385 745 C470 560 610 360 835 215" fill="none" stroke="#C62828" stroke-width="96" stroke-linecap="round" stroke-linejoin="round"/>
-  <!-- blue underline scribble -->
-  <path d="M230 880 C400 858 620 892 800 868" fill="none" stroke="#1565C0" stroke-width="30" stroke-linecap="round"/>
-  <!-- green and purple dots, family colours -->
-  <circle cx="800" cy="600" r="34" fill="#2E7D32"/>
-  <circle cx="885" cy="600" r="34" fill="#7B1FA2"/>
-</svg>
+<defs>
+ <radialGradient id="bg" cx="50%" cy="42%" r="75%"><stop offset="0" stop-color="#ffffff"/><stop offset=".65" stop-color="#f6f8fb"/><stop offset="1" stop-color="#e3e9f1"/></radialGradient>
+ <filter id="wob" filterUnits="userSpaceOnUse" x="-100" y="-100" width="1300" height="1300"><feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="9"/></filter>
+ <filter id="wobt" filterUnits="userSpaceOnUse" x="-100" y="-100" width="1900" height="1300"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="1" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3"/></filter>
+ <filter id="sh" filterUnits="userSpaceOnUse" x="-250" y="-300" width="700" height="600"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#1b2a44" flood-opacity=".28"/></filter>
+ <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset=".5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></linearGradient>
+ <g id="person"><!-- 100 wide, origin at bottom centre -->
+  <path d="M-50 0 C-50 -34 -30 -56 0 -56 C30 -56 50 -34 50 0 C50 6 46 9 40 9 L-40 9 C-46 9 -50 6 -50 0Z" fill="currentColor"/>
+  <circle cx="0" cy="-86" r="30" fill="currentColor"/>
+  <path d="M-50 0 C-50 -34 -30 -56 0 -56 C30 -56 50 -34 50 0 C50 6 46 9 40 9 L-40 9 C-46 9 -50 6 -50 0Z" fill="url(#shade)"/>
+  <circle cx="0" cy="-86" r="30" fill="url(#shade)"/>
+  <ellipse cx="-10" cy="-98" rx="15" ry="8" fill="url(#gloss)" transform="rotate(-25 -10 -98)"/>
+  <ellipse cx="-20" cy="-34" rx="11" ry="16" fill="url(#gloss)" transform="rotate(20 -20 -34)"/>
+ </g>
+<clipPath id="rr"><rect width="1024" height="1024" rx="230"/></clipPath></defs><g clip-path="url(#rr)"><rect width="1024" height="1024" fill="url(#bg)"/><g transform="translate(-12 -22)"><g fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#wob)"><path d="M168 470 C190 560 250 720 318 822 C372 750 430 600 468 534 C510 620 560 740 612 822 C700 700 800 500 905 332" stroke="#252528" stroke-width="58"/><path d="M180 462 C208 570 262 716 326 812 C384 744 438 612 474 546 C516 628 566 748 618 812 C706 690 806 506 894 346" stroke="#252528" stroke-width="36"/><path d="M168 470 C190 560 250 720 318 822 C372 750 430 600 468 534 C510 620 560 740 612 822 C700 700 800 500 905 332" stroke="#7a7a82" stroke-width="5" opacity=".55" transform="translate(-9 -6)"/><path d="M180 462 C208 570 262 716 326 812 C384 744 438 612 474 546 C516 628 566 748 618 812 C706 690 806 506 894 346" stroke="#7a7a82" stroke-width="4" opacity=".45" transform="translate(10 8)"/></g><g transform="translate(0 0) scale(1.0)"><g transform="translate(270 450) rotate(-6) scale(1.25)" style="color:#2f86e0" filter="url(#sh)"><use href="#person"/></g><g transform="translate(480 350) rotate(4) scale(1.25)" style="color:#ee4f8c" filter="url(#sh)"><use href="#person"/></g><g transform="translate(650 440) rotate(6) scale(1.15)" style="color:#f7c21f" filter="url(#sh)"><use href="#person"/></g><g transform="translate(815 720) rotate(8) scale(1.1)" style="color:#33b24a" filter="url(#sh)"><use href="#person"/></g></g></g></g></svg>

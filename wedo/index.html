@@ -6,7 +6,7 @@
 <title>WeDo: the family chore board</title>
 <meta name="description" content="WeDo is a voice-first family chore board that works as a whiteboard or chalkboard. Self-hosted by your family, no ads, no tracking. Currently in private testing.">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#FBFBF8">
+<meta name="theme-color" content="#FFFFFF">
 <link rel="canonical" href="https://apps.woods-fehr.ca/wedo/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -19,20 +19,31 @@
 <link rel="preload" href="assets/fonts/PermanentMarker-Regular.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="assets/wedo.css">
 </head>
-<body>
+<body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="pp"><path d="M-50 0C-50-34-30-56 0-56 30-56 50-34 50 0c0 6-4 9-10 9h-80c-6 0-10-3-10-9z" fill="currentColor"/><circle cy="-86" r="30" fill="currentColor"/><ellipse cx="-10" cy="-98" rx="13" ry="7" fill="#fff" opacity=".55" transform="rotate(-25 -10 -98)"/></g></defs></svg>
 <header class="nav"><a class="brand" href="./"><img src="icon.svg" alt="" width="32" height="32">WeDo</a><span class="sp"></span><a class="l" href="support/">Support</a><a class="l" href="privacy/">Privacy</a><a class="l" href="../">All apps</a></header>
 <main>
 <section class="wrap hero">
   <div>
     <h1>The family chore board that <span class="hl">listens.</span></h1>
-    <p class="lead">WeDo is a chore board for the whole family. Say what needs doing, tick it off when it's done, and watch the weekly scoreboard fill up. It looks like a whiteboard on the fridge, or a chalkboard if you prefer.</p>
+    <p class="lead">WeDo is a chore board for the whole family. Say what needs doing, tick it off when it's done, and watch the weekly scoreboard fill up. It looks like a clean whiteboard on the fridge, written with markers, or a chalkboard if you prefer.</p>
+    <div class="crew" aria-label="Four family members, each with their own colour"><svg viewBox="-55 -125 110 140" aria-hidden="true"><use href="#pp" style="color:#2F86E0"/></svg><svg viewBox="-55 -125 110 140" aria-hidden="true"><use href="#pp" style="color:#EE4F8C"/></svg><svg viewBox="-55 -125 110 140" aria-hidden="true"><use href="#pp" style="color:#F7C21F"/></svg><svg viewBox="-55 -125 110 140" aria-hidden="true"><use href="#pp" style="color:#33B24A"/></svg></div>
     <p><a class="btn primary" aria-disabled="true">In private testing</a> <a class="btn" href="#features">See what it does</a></p>
     <p class="fine">WeDo is not on the App Store yet. It is being tested by one family. Self-hosted by your family, no ads, no tracking.</p>
   </div>
   <figure>
-    <img class="shot" src="assets/parent-today-white.png" width="270" height="587" alt="Concept mockup of the WeDo Today screen on a whiteboard background, listing chores with each person's marker colour">
-    <figcaption>Concept preview, not final screenshots.</figcaption>
+    <img class="badge" src="assets/brand/wedo-icon-large.png" width="360" height="360" alt="The WeDo icon: a hand-drawn marker W with four little people in blue, pink, yellow and green, and WeDo written beneath">
   </figure>
+</section>
+
+<section class="wrap">
+  <div class="board"><img class="badge" src="assets/brand/wedo-badge.png" width="1200" height="525" alt="WeDo, Whiteboard Family To-Do App, on a whiteboard with three coloured checkboxes"></div>
+</section>
+
+<section class="wrap">
+  <div class="shots" style="grid-template-columns:minmax(0,17rem) 1fr;align-items:center">
+    <figure><img class="shot" src="assets/app-today-white.png" width="270" height="587" alt="Concept mockup of the WeDo Today screen on a whiteboard background, listing chores with each person's marker colour"><figcaption>Concept preview, not final screenshots.</figcaption></figure>
+    <div><h2 style="margin-top:0">Everyone gets a colour</h2><p class="lead">Each family member is a little person in their own colour. It follows them from the task list to the weekly scoreboard to the picker where you choose who does what.</p></div>
+  </div>
 </section>
 
 <section class="wrap" id="features">
