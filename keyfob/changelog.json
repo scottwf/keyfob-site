@@ -1,5 +1,16 @@
 [
   {
+    "version": "1.0 (15)",
+    "date": "2026-12-20",
+    "title": "Choose how Keyfob opens",
+    "notes": [
+      "Mac: a new \"Appearance and behaviour\" group in Settings. Pick the preferred view (quick search popover or full window) for a click on the menu bar icon and the main shortcut, turn \"Open window at launch\" on or off, and choose which tab to start on.",
+      "The other view stays one step away: it is in the icon's right-click menu and on an optional second shortcut.",
+      "If two choices disagree (for example Dock only with the popover preferred) Settings says so and falls back to the window.",
+      "iPhone and iPad: choose which tab to start on (Secrets, History or Stats)."
+    ]
+  },
+  {
     "version": "1.0 (14)",
     "date": "2026-12-20",
     "title": "Edit secrets, many environments, a real Mac window",
