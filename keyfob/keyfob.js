@@ -8,12 +8,12 @@
   // ---- Roadmap and changelog (edit roadmap.json / changelog.json) ----
   fetch('roadmap.json').then((r) => r.json()).then((items) => {
     $('road').innerHTML = items.map((i) =>
-      `<li class="glass st-${esc(i.status)}"><div class="h"><span>${esc(i.title)}</span><span class="pill st-${esc(i.status)}">${esc(LABEL[i.status] || i.status)}</span></div><p>${esc(i.detail || '')}</p></li>`).join('');
-  }).catch(() => { $('road').innerHTML = '<li class="glass">Roadmap unavailable.</li>'; });
+      `<li><div class="h"><span>${esc(i.title)}</span><span class="pill st-${esc(i.status)}">${esc(LABEL[i.status] || i.status)}</span></div><p>${esc(i.detail || '')}</p></li>`).join('');
+  }).catch(() => { $('road').innerHTML = '<li>Roadmap unavailable.</li>'; });
   fetch('changelog.json').then((r) => r.json()).then((items) => {
     $('log').innerHTML = items.map((e) =>
-      `<article class="glass entry"><h3>${esc(e.version)}: ${esc(e.title)}</h3><time datetime="${esc(e.date)}">${esc(e.date)}</time><ul>${(e.notes || []).map((n) => `<li>${esc(n)}</li>`).join('')}</ul></article>`).join('');
-  }).catch(() => { $('log').innerHTML = '<div class="glass entry">Changelog unavailable.</div>'; });
+      `<article class="entry"><div><div class="v">${esc(e.version)}</div><time datetime="${esc(e.date)}">${esc(e.date)}</time></div><div><h3>${esc(e.title)}</h3><ul>${(e.notes || []).map((n) => `<li>${esc(n)}</li>`).join('')}</ul></div></article>`).join('');
+  }).catch(() => { $('log').innerHTML = '<div class="entry">Changelog unavailable.</div>'; });
 
   // ---- Demo helpers ----
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
