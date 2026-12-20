@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.0 (11)",
+    "date": "2026-12-20",
+    "title": "Sign in once, use everywhere (optional)",
+    "notes": [
+      "New, off by default: sync your sign-in across your own devices with iCloud Keychain, so a new iPhone, iPad or Mac can offer \"Use sign-in from your other device\" instead of typing the client ID and secret.",
+      "It is end-to-end encrypted by Apple and nothing is sent to us. Devices then share one machine identity, which Settings explains; leave it off to keep one identity per device.",
+      "You can remove the synced copies at any time from Settings."
+    ]
+  },
+  {
     "version": "1.0 (10)",
     "date": "2026-12-20",
     "title": "Menu bar popover fix",

@@ -50,6 +50,11 @@
     "detail": "Switch between several Infisical servers, each with its own secret, offline copy and history."
   },
   {
+    "title": "Optional sign-in sync with iCloud Keychain",
+    "status": "done",
+    "detail": "Off by default. Sign in on a new device from your other one without typing the client ID and secret; Apple encrypts it end to end and nothing reaches our servers."
+  },
+  {
     "title": "Shortcuts, widget and control",
     "status": "done",
     "detail": "Copy a secret from Shortcuts after Face ID; a widget of recently used secret names (never values); a search control."
