@@ -10,7 +10,7 @@ A native SwiftUI app for iPhone, iPad and Mac. Browse, search, reveal, copy and 
 
 ![iPhone](https://img.shields.io/badge/iPhone-supported-0F3D4C) ![iPad](https://img.shields.io/badge/iPad-supported-0F3D4C) ![macOS](https://img.shields.io/badge/macOS-supported-0F3D4C) ![SwiftUI](https://img.shields.io/badge/Swift-SwiftUI-F05138?logo=swift&logoColor=white) ![Privacy: Data Not Collected](https://img.shields.io/badge/Privacy-Data%20Not%20Collected-2E7D32)
 
-[Website](https://apps.woods-fehr.ca/keyfob/) · [Roadmap](https://apps.woods-fehr.ca/keyfob/#roadmap) · [Changelog](https://apps.woods-fehr.ca/keyfob/#changelog) · [Privacy](https://apps.woods-fehr.ca/keyfob/privacy/) · [Support](https://apps.woods-fehr.ca/keyfob/support/)
+[Website](https://apps.woods-fehr.ca/keyfob/) · [Roadmap](https://apps.woods-fehr.ca/keyfob/roadmap/) · [Changelog](https://apps.woods-fehr.ca/keyfob/changelog/) · [Privacy](https://apps.woods-fehr.ca/keyfob/privacy/) · [Support](https://apps.woods-fehr.ca/keyfob/support/)
 
 </div>
 
@@ -18,7 +18,7 @@ A native SwiftUI app for iPhone, iPad and Mac. Browse, search, reveal, copy and 
 
 ## Status
 
-Keyfob is in **TestFlight beta** and is coming to the App Store. There is no public beta link yet. Follow the [website](https://apps.woods-fehr.ca/keyfob/) for the release.
+Keyfob is a **free beta**, coming to TestFlight soon. There is no public beta link yet. Follow the [website](https://apps.woods-fehr.ca/keyfob/) for news.
 
 ## Features
 
@@ -92,7 +92,7 @@ Open http://localhost:8080/ (serve over HTTP, not `file://`, because roadmap, ch
 ### Layout
 - `index.html` hub; cards come from `apps.json` (a static copy is the no-JS fallback)
 - `assets/site.css` shared glass styles and light/dark colours
-- `keyfob/` landing page (`index.html`, `keyfob.css`, `keyfob.js`), `support/`, `privacy/`
+- `keyfob/` product page (`index.html`, `keyfob.css`, `keyfob.js`, `og.png` share image), `roadmap/`, `changelog/`, `support/`, `privacy/`
 - `keyfob/roadmap.json` items: `title`, `status` (`in-progress`, `planned`, `idea`, `done`), `detail`
 - `keyfob/changelog.json` newest first: `version`, `date`, `title`, `notes[]`
 

@@ -4,36 +4,131 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Keyfob: Secrets client for Infisical</title>
-<meta name="description" content="Keyfob unlocks with Face ID or Touch ID, then lets you search and copy secrets from your self-hosted Infisical on iPhone, iPad and the Mac menu bar.">
+<meta name="description" content="Keyfob unlocks with Face ID or Touch ID, then lets you search and copy secrets from your self-hosted Infisical on iPhone, iPad and the Mac menu bar. Free beta.">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#2B5FD9">
+<meta name="theme-color" content="#0f3d4c">
+<link rel="canonical" href="https://apps.woods-fehr.ca/keyfob/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Keyfob">
+<meta property="og:title" content="Keyfob: Secrets client for Infisical">
+<meta property="og:description" content="Keyfob unlocks with Face ID or Touch ID, then lets you search and copy secrets from your self-hosted Infisical on iPhone, iPad and the Mac menu bar. Free beta.">
+<meta property="og:url" content="https://apps.woods-fehr.ca/keyfob/">
+<meta property="og:image" content="https://apps.woods-fehr.ca/keyfob/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Keyfob key fob with a Face ID fingerprint on teal, beside the words Infisical secrets, behind Face ID.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Keyfob: Secrets client for Infisical">
+<meta name="twitter:description" content="Keyfob unlocks with Face ID or Touch ID, then lets you search and copy secrets from your self-hosted Infisical on iPhone, iPad and the Mac menu bar. Free beta.">
+<meta name="twitter:image" content="https://apps.woods-fehr.ca/keyfob/og.png">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="keyfob.css">
+<script>document.documentElement.classList.add('js')</script>
+<script>{var h=location.hash;if(h==='#roadmap'||h==='#changelog')location.replace(h.slice(1)+'/')}</script>
 </head>
 <body>
 <header class="nav">
-  <a class="brand" href="./"><img src="icon.svg" alt="" width="28" height="28">Keyfob</a>
+  <a class="brand" href="./" aria-label="Keyfob home"><img src="icon.svg" alt="" width="28" height="28"><span class="bt">Keyfob</span></a>
   <span class="sp"></span>
-  <a class="l hide-s" href="#features">Features</a>
-  <a class="l hide-s" href="#roadmap">Roadmap</a>
-  <a class="l hide-s" href="#changelog">Changelog</a>
-  <a class="l" href="../">All apps</a>
+  <a class="l hide-s" href="./" aria-current="page">Home</a>
+  <a class="l" href="roadmap/">Roadmap</a>
+  <a class="l" href="changelog/">Changelog</a>
+  <a class="l" href="privacy/">Privacy</a>
+  <a class="l" href="support/">Support</a>
 </header>
 
 <main>
-<div class="band">
+<div class="band hero-band">
 <section class="wrap hero">
   <div class="hero-text">
     <h1>Infisical secrets, behind Face&nbsp;ID.</h1>
     <p class="lead">Keyfob is a secrets client for Infisical. Unlock with Face ID or Touch ID, search, and copy. On iPhone, iPad and the Mac menu bar.</p>
     <div class="cta">
-      <a class="btn primary" aria-disabled="true">Coming to the App Store</a>
-      <a class="btn" href="#features">See features</a>
+      <a class="btn primary" aria-disabled="true">TestFlight coming soon</a>
+      <a class="btn" href="#how">See how it works</a>
     </div>
-    <p class="fine">Planned as a one-time purchase. No accounts. No tracking.</p>
+    <p class="fine">Free beta. No accounts. No tracking.</p>
   </div>
-  <div class="stage"><img class="fob" src="fob.svg" alt="" width="132" height="241"><div class="demo-mac" id="mac" aria-label="Animation: the Keyfob menu bar popover unlocks with Touch ID, searches for a secret and copies it" role="img">
-    <div class="desk">
+  <div class="hero-fob"><img class="fob" src="fob.svg" alt="The Keyfob key fob: a fingerprint on a key fob hanging from a key ring." width="230" height="420"></div>
+</section>
+</div>
+
+<section class="wrap block" id="features">
+  <h2 class="sec rv">What it does</h2>
+  <p class="sec-lead rv">Keyfob is a client for the Infisical server you already run. It reads, finds and copies, and it can add new secrets.</p>
+  <div class="feats">
+    <article class="f rv"><h3>Search and copy</h3><p>Fuzzy search across projects, environments and folders. One key to copy the value, another for the name.</p></article>
+    <article class="f rv" style="--d:1"><h3>Create secrets</h3><p>Add a secret or a folder without opening a browser. Folders with approval policies are handled.</p></article>
+    <article class="f rv"><h3>Mac menu bar</h3><p>A global shortcut opens a search-first popover and starts Touch ID right away. Copied values stay out of clipboard managers.</p></article>
+    <article class="f rv" style="--d:1"><h3>Easy setup</h3><p>Paste your server URL and machine identity, test the connection, done. Pair a new device from the Mac without retyping the URL.</p></article>
+  </div>
+  <p class="sec-note rv">Native on iPhone, iPad and Mac, with Apple's own materials, glass tab bars and standard controls.</p>
+</section>
+
+<div class="band sec-band" id="security">
+<section class="wrap block">
+  <h2 class="sec rv">Security and privacy</h2>
+  <p class="sec-lead rv">Keyfob connects straight to your server. The developer runs no servers for the app, so nothing you view, search or copy passes through anyone else.</p>
+  <div class="feats">
+    <article class="f rv"><h3>Face ID and Touch ID unlock</h3><p>The client secret lives in the Keychain behind biometrics. It is not just a screen in front of the app.</p></article>
+    <article class="f rv" style="--d:1"><h3>Per-device machine identity</h3><p>Every device signs in as its own Infisical machine identity. Lose a phone and you revoke that one identity.</p></article>
+    <article class="f rv" style="--d:2"><h3>No delete permission</h3><p>Each device's identity can read, create and edit, but not delete. A slip can't wipe a secret.</p></article>
+    <article class="f rv"><h3>Copies that expire</h3><p>Values stay hidden until you tap to reveal, and hide again after 30 seconds. Copies skip Universal Clipboard and are cleared after 60.</p></article>
+    <article class="f rv" style="--d:1"><h3>Offline encrypted cache</h3><p>Opt in per project. Encrypted with AES-GCM, read-only offline, and it expires after the age you choose.</p></article>
+    <article class="f rv" style="--d:2"><h3>Nothing collected</h3><p>No analytics, no ads, no third-party SDKs. App privacy label: Data Not Collected.</p></article>
+  </div>
+  <p class="sec-note rv">Read the full <a href="privacy/">privacy policy</a>.</p>
+</section>
+</div>
+
+<section class="story" id="how">
+  <div class="pin">
+    <div class="wrap story-grid">
+      <div class="story-text">
+        <h2 class="sec">How it works</h2>
+        <div class="rail" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <ol class="steps">
+          <li class="step sc"><h3>Unlock</h3><p>Face ID or Touch ID opens the Keychain. Your client secret is protected by biometrics, not just hidden behind a screen.</p></li>
+          <li class="step sc"><h3>Browse</h3><p>Pick a project and environment, then scroll or search. Names and folders show; values stay hidden.</p></li>
+          <li class="step sc"><h3>Copy</h3><p>Tap to reveal a value, or copy it straight away. The copy stays on this device and skips Universal Clipboard.</p></li>
+          <li class="step sc"><h3>Expire</h3><p>A revealed value hides again after 30 seconds. The copy is cleared from the clipboard after 60.</p></li>
+        </ol>
+      </div>
+      <div class="demo-phone" role="img" aria-label="The Keyfob iPhone app, with made-up sample secrets: Face ID unlocks the list, a value is revealed and copied, then it hides again and the copy expires after 60 seconds.">
+        <div class="phone">
+          <div class="island"></div>
+          <div class="screen">
+            <div class="fid sc"><i class="ring sc"></i><svg viewBox="0 0 48 48" width="54" height="54" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 16V9a3 3 0 0 1 3-3h7M32 6h7a3 3 0 0 1 3 3v7M42 32v7a3 3 0 0 1-3 3h-7M16 42H9a3 3 0 0 1-3-3v-7M17 19v4M31 19v4M24 19v8h-2M17 32c4 3 10 3 14 0"/></svg><p>Face ID</p></div>
+            <div class="list sc">
+              <div class="ttl">Secrets</div>
+              <div class="seg"><span class="on">prod</span><span>staging</span><span>dev</span></div>
+              <div class="s2"><svg viewBox="0 0 20 20" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M13 13l4 4"/></svg>Search</div>
+              <ul class="rows">
+            <li class="sc" style="--i:0"><b>STRIPE_API_KEY</b><small>/payments</small><span class="v"><span class="m">&bull;&bull;&bull;&bull;&bull;&bull;</span></span></li>
+            <li class="sc" style="--i:1"><b>STRIPE_WEBHOOK_SECRET</b><small>/payments</small><span class="v"><span class="m">&bull;&bull;&bull;&bull;&bull;&bull;</span></span></li>
+            <li class="hot sc" style="--i:2"><b>DATABASE_URL</b><small>/backend</small><span class="v"><span class="m sc">&bull;&bull;&bull;&bull;&bull;&bull;</span><span class="t sc">postgres://&hellip;</span></span></li>
+            <li class="sc" style="--i:3"><b>SMTP_PASSWORD</b><small>/mail</small><span class="v"><span class="m">&bull;&bull;&bull;&bull;&bull;&bull;</span></span></li>
+            <li class="sc" style="--i:4"><b>SENTRY_DSN</b><small>/backend</small><span class="v"><span class="m">&bull;&bull;&bull;&bull;&bull;&bull;</span></span></li>
+            <li class="sc" style="--i:5"><b>S3_ACCESS_KEY</b><small>/storage</small><span class="v"><span class="m">&bull;&bull;&bull;&bull;&bull;&bull;</span></span></li>
+              </ul>
+            </div>
+            <div class="snack sc">Copied. Clears in <span class="n sc"></span> s<i class="bar sc"></i></div>
+            <div class="tabbar"><span class="on">Secrets</span><span>Folders</span><span>Settings</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap block" id="mac">
+  <div class="mac-grid">
+    <div class="mac-text">
+      <h2 class="sec rv">On the Mac, one shortcut away</h2>
+      <p class="rv">A global shortcut opens a search-first popover in the menu bar and starts Touch ID right away. Type a few letters, press return, and the value is on your clipboard, kept out of clipboard managers.</p>
+    </div>
+    <div class="demo-mac" id="mac-demo">
+    <div class="desk" id="mac" role="img" aria-label="Animation, with made-up sample data: the Keyfob menu bar popover unlocks with Touch ID, searches for a secret and copies it">
       <div class="menubar"><span class="apple">&#63743;</span><b>Finder</b><span class="mi">File</span><span class="mi">Edit</span><span class="sp"></span><span class="kh" id="mkh"><svg viewBox="0 0 100 100" width="14" height="14"><path d="M4 50A46 46 0 1 1 96 50A46 46 0 1 1 4 50ZM41.5 48.5A12 12 0 1 1 58.5 48.5L63 74H37Z" fill="currentColor" fill-rule="evenodd"/></svg></span><span class="mi">Fri 9:41</span></div>
       <div class="pop" id="pop" data-state="closed">
         <div class="lock">
@@ -48,70 +143,28 @@
         <div class="toast" id="toast">Copied. Clears in 60 s</div>
       </div>
     </div>
-  </div></div>
+    </div>
+  </div>
+</section>
+
+<div class="band close">
+<section class="wrap close-grid">
+  <div class="rv">
+    <h2 class="sec">Free beta, coming to TestFlight.</h2>
+    <p class="sec-lead">There is no public beta link yet. See what is built and what is next on the roadmap.</p>
+    <div class="cta">
+      <a class="btn primary" aria-disabled="true">TestFlight coming soon</a>
+      <a class="btn" href="roadmap/">See the roadmap</a>
+    </div>
+  </div>
+  <div class="close-fob"><img class="fob" src="fob.svg" alt="" width="230" height="420" loading="lazy"></div>
 </section>
 </div>
-
-<section class="wrap" id="phone-sec">
-  <div class="split">
-    <div class="demo-phone" aria-label="Animation: the Keyfob iPhone app unlocks with Face ID and shows a list of secrets" role="img">
-      <div class="phone" id="phone">
-        <div class="island"></div>
-        <div class="screen" data-state="locked">
-          <div class="fid" id="fid"><svg viewBox="0 0 48 48" width="54" height="54" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 16V9a3 3 0 0 1 3-3h7M32 6h7a3 3 0 0 1 3 3v7M42 32v7a3 3 0 0 1-3 3h-7M16 42H9a3 3 0 0 1-3-3v-7M17 19v4M31 19v4M24 19v8h-2M17 32c4 3 10 3 14 0"/></svg><p>Face ID</p></div>
-          <div class="list">
-            <div class="ttl">Secrets</div>
-            <div class="seg"><span class="on">prod</span><span>staging</span><span>dev</span></div>
-            <div class="s2"><svg viewBox="0 0 20 20" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M13 13l4 4"/></svg>Search</div>
-            <ul id="rows"></ul>
-          </div>
-          <div class="tabbar"><span class="on">Secrets</span><span>Folders</span><span>Settings</span></div>
-        </div>
-      </div>
-    </div>
-    <div class="split-text">
-      <h2>Native on iPhone, iPad and Mac</h2>
-      <p>Keyfob follows Apple's current design language: native materials, glass tab bars and standard controls. Values stay hidden until you tap to reveal, and hide again after 30 seconds.</p>
-      <p>Copies stay on this device, skip Universal Clipboard and are cleared after 60 seconds.</p>
-    </div>
-  </div>
-</section>
-
-<section class="wrap" id="features">
-  <h2 class="sec">Features</h2>
-  <div class="feats">
-    <article class="f"><h3>Face ID and Touch ID unlock</h3><p>The client secret lives in the Keychain behind biometrics. It is not just a screen in front of the app.</p></article>
-    <article class="f"><h3>Search and copy</h3><p>Fuzzy search across projects, environments and folders. One key to copy the value, another for the name.</p></article>
-    <article class="f"><h3>Create secrets</h3><p>Add a secret or a folder without opening a browser. Folders with approval policies are handled.</p></article>
-    <article class="f"><h3>Mac menu bar</h3><p>A global shortcut opens a search-first popover and starts Touch ID right away. Copied values stay out of clipboard managers.</p></article>
-    <article class="f"><h3>Offline encrypted cache</h3><p>Opt in per project. Encrypted with AES-GCM, read-only offline, and it expires after the age you choose.</p></article>
-    <article class="f"><h3>No delete permission</h3><p>Each device's identity can read, create and edit, but not delete. A slip can't wipe a secret.</p></article>
-    <article class="f"><h3>Per-device machine identity</h3><p>Every device signs in as its own Infisical machine identity. Lose a phone and you revoke that one identity.</p></article>
-    <article class="f"><h3>Easy setup</h3><p>Paste your server URL and machine identity, test the connection, done. Pair a new device from the Mac without retyping the URL.</p></article>
-  </div>
-</section>
-
-<section class="wrap" id="roadmap">
-  <h2 class="sec">Roadmap</h2>
-  <p class="lead">Keyfob is in TestFlight beta and free for now. This list is updated with every build.</p>
-  <ol class="road" id="road"><li>Loading roadmap...</li></ol>
-</section>
-
-<section class="wrap" id="changelog">
-  <h2 class="sec">Changelog</h2>
-  <div id="log" class="log"><div class="entry">Loading changelog...</div></div>
-</section>
-
-<section class="wrap">
-  <div class="notice">
-    <p><strong>Keyfob is an independent app and is not affiliated with, endorsed by or sponsored by Infisical.</strong> Infisical is a trademark of its respective owner and is named here only to describe what Keyfob works with.</p>
-  </div>
-</section>
 </main>
-
 <footer class="wrap">
-  <p><a href="support/">Support</a> &middot; <a href="privacy/">Privacy</a> &middot; <a href="../">All apps</a></p>
-  <p>Privacy: Data Not Collected. &copy; Scott Woods-Fehr</p>
+  <nav aria-label="Footer"><a href="./">Home</a><a href="roadmap/">Roadmap</a><a href="changelog/">Changelog</a><a href="privacy/">Privacy</a><a href="support/">Support</a><a href="../">All apps</a></nav>
+  <p>Free beta. Privacy: Data Not Collected. &copy; Scott Woods-Fehr</p>
+  <p class="small">Keyfob is an independent app and is not affiliated with, endorsed by or sponsored by Infisical. Infisical is a trademark of its respective owner and is named here only to describe what Keyfob works with.</p>
 </footer>
 <script src="keyfob.js"></script>
 </body>
