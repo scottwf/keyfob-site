@@ -1,5 +1,17 @@
 [
   {
+    "version": "1.0 (18)",
+    "date": "2026-12-21",
+    "title": "Delayed lock, a random value generator and keyboard driving",
+    "notes": [
+      "Delayed lock: choose how long Keyfob stays unlocked after you leave it: immediately (the default), 1, 2, 5 or 15 minutes. On the Mac the popover keeps your last search and selection until the time is up. It still locks at once when the Mac sleeps or the screen locks. Secret values are never saved, and copied values still clear after 60 seconds.",
+      "Random value generator: when you add or edit a secret, \"Generate random value…\" fills the Value with a random token or code. Choose the length, letters, digits and symbols, or hex, URL-safe base64 or a memorable passphrase, and copy it with one tap. It uses the system's secure random source and never touches the network.",
+      "Mac popover keyboard driving: Up and Down select, Right opens the secret's details inside the popover, Left goes back, Return copies the value, ⌘Return copies the name, ⌘R reveals, ⌘N makes a new secret and Esc closes.",
+      "Mac popover header: an \"Open Keyfob\" button for the full window, the + button, and a menu (three lines) with Settings (⌘,) and Quit (⌘Q).",
+      "Mac Settings is now organised in tabs: General, Shortcuts, Privacy, Servers and About."
+    ]
+  },
+  {
     "version": "1.0 (15)",
     "date": "2026-12-20",
     "title": "Choose how Keyfob opens",

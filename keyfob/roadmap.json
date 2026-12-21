@@ -75,6 +75,21 @@
     "detail": "Dock and menu bar by default: a normal window plus the quick menu bar popover."
   },
   {
+    "title": "Delayed lock",
+    "status": "done",
+    "detail": "Stay unlocked for 1, 2, 5 or 15 minutes after you leave, or lock at once (the default). Locks on sleep and screen lock either way."
+  },
+  {
+    "title": "Random value generator",
+    "status": "done",
+    "detail": "Fill a new or edited secret with a random token, hex, base64url or passphrase. Made on the device, never over the network."
+  },
+  {
+    "title": "Keyboard driving in the Mac popover",
+    "status": "done",
+    "detail": "Arrow keys to choose, Right for details, Left to go back, Return to copy, plus the Open Keyfob button and menu in the header."
+  },
+  {
     "title": "App Store release",
     "status": "planned",
     "detail": "Review notes, screenshots and a public listing. Free for now."
