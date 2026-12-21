@@ -1,5 +1,17 @@
 [
   {
+    "version": "1.0 (19)",
+    "date": "2026-12-21",
+    "title": "Generator options, sort, a calmer Mac header and the Hyper key",
+    "notes": [
+      "Generate random value now opens an options sheet first: choose the type (characters, hex, URL-safe base64 or passphrase), length or words, and letters, digits and symbols. Nothing is generated until you tap Generate; then preview it, Regenerate as often as you like, and tap Use this value. Your last choices are remembered (the settings only, never a value).",
+      "Sort secrets: a Sort button on the project list (iPhone, iPad and Mac window) and in the Mac popover offers Alphabetical (the default), Newest (by created date in Infisical) and Most recently used (the last time you viewed or copied a secret on this device, kept in the encrypted local history and never synced). Your choice is remembered.",
+      "Mac window header: one search field (no second search icon), a clearer count line, and calmer environment filters where the selected one stands out and each environment keeps its own colour, so Development, Staging and Production no longer look alike.",
+      "Mac shortcuts: any mix of the four modifier keys works for the global shortcuts, including all four (the Hyper key from Karabiner and other remappers). New \"Hyper + letter\" pickers set it directly.",
+      "Mac Settings, Servers tab: Lock now and Forget this server sit under a clear heading."
+    ]
+  },
+  {
     "version": "1.0 (18)",
     "date": "2026-12-21",
     "title": "Delayed lock, a random value generator and keyboard driving",
