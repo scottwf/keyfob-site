@@ -90,6 +90,16 @@
     "detail": "Arrow keys to choose, Right for details, Left to go back, Return to copy, plus the Open Keyfob button and menu in the header."
   },
   {
+    "title": "Generator options",
+    "status": "done",
+    "detail": "Choose type, length and characters, preview and regenerate before using a random value."
+  },
+  {
+    "title": "Sort secrets",
+    "status": "done",
+    "detail": "Alphabetical, newest or most recently used, remembered."
+  },
+  {
     "title": "App Store release",
     "status": "planned",
     "detail": "Review notes, screenshots and a public listing. Free for now."
