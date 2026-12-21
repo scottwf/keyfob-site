@@ -58,7 +58,7 @@ All screenshots use Keyfob's built-in Demo mode with fictional sample data.
 ## Security and privacy
 
 - No analytics and no tracking.
-- No data collected: the App Store privacy label is **Data Not Collected**.
+- No data collected: once Keyfob ships on the App Store, its privacy label will say **Data Not Collected**.
 - Connections use HTTPS only.
 - Secret values are never written to history or shown in widgets.
 - The offline cache is encrypted on the device.
