@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy and limits | Shield Core</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Where data stays, and what Shield Core does not do yet.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="status" role="region" aria-label="Project status">
+<div class="wrap"><strong>Early development.</strong> Shield Core has been tested on fictional documents only. It is not ready for real client data.</div>
+</div>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="index.html"><img src="assets/logo-mark.svg" alt="" width="36" height="36">Shield Core</a>
+<nav aria-label="Main">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="how-it-works.html">How it works</a></li>
+<li><a href="privacy-and-limits.html" aria-current="page">Privacy and limits</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main">
+<section>
+<div class="wrap narrow">
+<h1>Privacy and limits</h1>
+<div class="note"><strong>Do not use real client data.</strong> Shield Core has only been tested on invented documents. Nothing here has been checked against real files, and its output should not be treated as safe to send anywhere yet.</div>
+<h2>Where data stays</h2>
+<ul class="plain">
+<li>It runs on a server you control. It is designed to make no network calls.</li>
+<li>Original documents and the code-to-value mapping are meant to stay on that server.</li>
+<li>Only the coded text is meant to go to an AI tool, and that is your decision each time.</li>
+</ul>
+<h2>What it does not do yet</h2>
+<ul class="plain">
+<li>Names and organizations are only found with a dictionary. Statistical name detection is a later stage.</li>
+<li>Most street addresses are not detected.</li>
+<li>Saskatchewan legal land descriptions are not detected, and the formats are not confirmed.</li>
+<li>Dollar amounts are not replaced; that is a policy choice still to be made.</li>
+<li>Scanned documents and images are blocked, not read.</li>
+<li>No review screen, restore, audit log, encrypted code table or user sign-in.</li>
+<li>Output is plain text, not a rewritten Word, Excel or PDF file.</li>
+</ul>
+<h2>Blocking is normal</h2>
+<p>If a file looks unexpected, Shield Core refuses it rather than guess. That is the intended behaviour, but it means some real-world files will be blocked.</p>
+<h2>About test results</h2>
+<p>Our internal tests give good results on a small invented set, but those recognizers were written while looking at that set, so the results are optimistic. We are not publishing accuracy figures. A separate held-out test set is required before any rate would mean much.</p>
+<h2>What we do not claim</h2>
+<p>Shield Core has no certifications. We make no statement about compliance with privacy law (such as PIPEDA) or law society rules. Whether and how a firm may use AI tools is for the firm to decide with its regulator's guidance.</p>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<div>
+<p><strong>Shield Core</strong>, an anonymizing tool for legal documents.</p>
+<p>Early development. Fictional test documents only. Not certified, and no compliance claims are made.</p>
+</div>
+<div>
+<p>&copy; <span data-year>2026</span> Shield Core. Logo and artwork are original.</p>
+<p><a href="privacy-and-limits.html">Privacy and limits</a> &middot; <a href="contact.html">Contact</a></p>
+</div>
+</div>
+</footer>
+<script src="js/main.js" defer></script>
+</body>
+</html>

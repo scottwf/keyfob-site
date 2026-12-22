@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="ht"><title id="ht">Layered Precambrian rock, a glacial lake and pine silhouettes</title>
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DDE5EA"/><stop offset="1" stop-color="#F3EFE8"/></linearGradient></defs>
+<rect width="1200" height="420" fill="url(#sky)"/>
+<circle cx="930" cy="95" r="34" fill="#E9A66B"/>
+<path d="M0 250c90-60 170-70 260-40s150 20 240-30 190-70 290-30 190 40 410-10v290H0z" fill="#8A929A"/>
+<path d="M0 285c110-40 200-50 300-20s180 20 280-20 200-40 300-10 210 20 320-15v200H0z" fill="#6A737C"/>
+<path d="M0 320c120-25 210-30 330-5s200 10 310-15 220-20 330 5 140 5 230-10v125H0z" fill="#4A5158"/>
+<path d="M120 330c100-14 240-18 380-8s280 12 420 0 200-8 280 4v40H120z" fill="#1D4E6B"/>
+<path d="M200 345c120-6 260-8 400-3m150 2c120 4 240 2 330-4" stroke="#7FA9C2" stroke-width="2" fill="none" opacity=".7"/>
+<path d="M0 372c140-12 260-6 420 0s300 6 460-2 220-6 320 0v50H0z" fill="#22262A"/>
+<g fill="#2F5D46">
+<path d="M60 372l22-70 22 70zM82 372l30-96 30 96zM160 372l18-58 18 58z"/>
+<path d="M1010 372l24-80 24 80zM1050 372l30-104 30 104zM1110 372l20-64 20 64zM960 372l16-52 16 52z"/>
+</g>
+<g fill="#1F4533"><path d="M95 372l20-62 20 62zM1085 372l22-72 22 72z"/></g>
+</svg>

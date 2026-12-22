@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shield Core: anonymize legal documents on your own server</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Shield Core replaces names, addresses and IDs with traceable codes before text goes to AI tools, on your own server. Early development.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="status" role="region" aria-label="Project status">
+<div class="wrap"><strong>Early development.</strong> Shield Core has been tested on fictional documents only. It is not ready for real client data.</div>
+</div>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="index.html"><img src="assets/logo-mark.svg" alt="" width="36" height="36">Shield Core</a>
+<nav aria-label="Main">
+<ul>
+<li><a href="index.html" aria-current="page">Home</a></li>
+<li><a href="how-it-works.html">How it works</a></li>
+<li><a href="privacy-and-limits.html">Privacy and limits</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main">
+<div class="hero">
+<div class="wrap">
+<h1>Anonymize legal documents before they reach an AI tool.</h1>
+<p class="lead">Shield Core replaces names, addresses and ID numbers with traceable codes. It runs on your own office server, so the original text stays with you.</p>
+<p><a class="btn" href="how-it-works.html">See how it works</a><a class="btn alt" href="privacy-and-limits.html">Read the limits</a></p>
+</div>
+<img class="hero-art" src="assets/hero.svg" alt="Illustration: bands of grey granite rock rising above a blue lake, with dark green pine trees along the shore.">
+</div>
+
+<section>
+<div class="wrap">
+<h2>What it does</h2>
+<p class="narrow">Lawyers and legal staff want to use AI tools to summarize, draft and search. The documents contain client details that should not leave the office. Shield Core sits in between: it finds the sensitive details, swaps each one for a code, and keeps the key on your server.</p>
+<div class="demo">
+<figure>
+<figcaption>Before (fictional example)</figcaption>
+<pre><mark>Jane Q. Sample</mark> of <mark>12 Example Road, Testville</mark> signed on <mark>2020-01-15</mark>. SIN: <mark>000 000 000</mark>.</pre>
+</figure>
+<figure>
+<figcaption>After: what the AI tool sees</figcaption>
+<pre><span class="tok">&lt;PERSON_a1b2c3d4&gt;</span> of <span class="tok">&lt;ADDRESS_9f8e7d6c&gt;</span> signed on <span class="tok">&lt;DATE_5a4b3c2d&gt;</span>. SIN: <span class="tok">&lt;SIN_0e1f2a3b&gt;</span>.</pre>
+</figure>
+</div>
+<p>The same person always gets the same code within a matter, so the AI output still makes sense. Codes shown here are illustrative; the exact set of types is still changing.</p>
+</div>
+</section>
+
+<section class="tint">
+<div class="wrap">
+<h2>Why a server for the whole office</h2>
+<div class="grid">
+<article class="card"><h3>One shared tool</h3><p>Everyone in the office uses the same anonymizer with the same settings. No one has to install, update or configure anything on a desktop.</p></article>
+<article class="card pine"><h3>One audit trail</h3><p>Every file that goes through is recorded in one place, so the office can answer "what was sent, and when" without collecting logs from individual machines. <em>The audit log is planned and not built yet.</em></p></article>
+<article class="card rock"><h3>Consistent codes</h3><p>Because the key lives in one place, a name gets the same code no matter who processes the file. That is hard to do across separate desktop copies.</p></article>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<h2>Where the data stays</h2>
+<p class="narrow">Shield Core is built to make no network calls. Documents and the table that maps codes back to real values stay on the server you run it on. Only the coded text is meant to leave. See <a href="privacy-and-limits.html">privacy and limits</a> for what is and is not in place today.</p>
+<h2>Built with Canada in mind</h2>
+<p class="narrow">The goal is coverage of Canadian identifiers, such as Social Insurance Numbers, postal codes and land titles, starting with Saskatchewan. Some of this exists and some does not yet. The <a href="privacy-and-limits.html">limits page</a> lists what is missing.</p>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<div>
+<p><strong>Shield Core</strong>, an anonymizing tool for legal documents.</p>
+<p>Early development. Fictional test documents only. Not certified, and no compliance claims are made.</p>
+</div>
+<div>
+<p>&copy; <span data-year>2026</span> Shield Core. Logo and artwork are original.</p>
+<p><a href="privacy-and-limits.html">Privacy and limits</a> &middot; <a href="contact.html">Contact</a></p>
+</div>
+</div>
+</footer>
+<script src="js/main.js" defer></script>
+</body>
+</html>

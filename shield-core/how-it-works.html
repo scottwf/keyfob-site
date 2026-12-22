@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How it works | Shield Core</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Detect, replace with codes, review, restore: how Shield Core anonymizes documents.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="status" role="region" aria-label="Project status">
+<div class="wrap"><strong>Early development.</strong> Shield Core has been tested on fictional documents only. It is not ready for real client data.</div>
+</div>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="index.html"><img src="assets/logo-mark.svg" alt="" width="36" height="36">Shield Core</a>
+<nav aria-label="Main">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="how-it-works.html" aria-current="page">How it works</a></li>
+<li><a href="privacy-and-limits.html">Privacy and limits</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main">
+<section>
+<div class="wrap narrow">
+<h1>How it works</h1>
+<p>Four steps, all on your own server. If any step fails, the file is blocked and nothing is output. It does not hand back a half-processed document.</p>
+<ol class="steps">
+<li><h3>Detect</h3><p>The file is read as text. Rules and dictionaries look for people, organizations, identifiers (such as SINs), postal codes, phone numbers, dates and similar details. Detection is not perfect, which is why step 3 exists.</p></li>
+<li><h3>Replace with codes</h3><p>Each detected value becomes a typed code like <code>&lt;PERSON_a1b2c3d4&gt;</code>. Codes are derived from a secret key kept on the server, so the same value gets the same code, and the code reveals nothing about the original.</p></li>
+<li><h3>Review</h3><p>A person checks the coded text before it goes anywhere, and can catch details the detector missed. <em>The review screen is planned and not built yet.</em></p></li>
+<li><h3>Restore on your own server</h3><p>When the AI tool's answer comes back with codes in it, the server swaps the real values back in. The mapping never leaves the office. <em>Restore is planned and not built yet.</em></p></li>
+</ol>
+<div class="note"><strong>Where this stands.</strong> Detection and replacement exist and have been tried on fictional documents. Review, restore, the audit log, an encrypted code table and sign-in are still to be built.</div>
+<h2>Files</h2>
+<p>Text, CSV, spreadsheet and some document formats go in. Output today is plain text. Scanned or image-only files are blocked, because there is no text recognition yet.</p>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<div>
+<p><strong>Shield Core</strong>, an anonymizing tool for legal documents.</p>
+<p>Early development. Fictional test documents only. Not certified, and no compliance claims are made.</p>
+</div>
+<div>
+<p>&copy; <span data-year>2026</span> Shield Core. Logo and artwork are original.</p>
+<p><a href="privacy-and-limits.html">Privacy and limits</a> &middot; <a href="contact.html">Contact</a></p>
+</div>
+</div>
+</footer>
+<script src="js/main.js" defer></script>
+</body>
+</html>
