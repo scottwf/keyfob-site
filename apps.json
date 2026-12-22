@@ -45,6 +45,14 @@
       "url": "/tapout/",
       "icon": "assets/icons/tapout.png",
       "accent": "#F59E0B"
+    },
+    {
+      "slug": "shield-core",
+      "name": "Shield Core",
+      "tagline": "Early development: anonymizes legal documents on your own server. Tested on fictional data only, not ready for real client files.",
+      "status": "live",
+      "icon": "shield-core/assets/logo-mark.svg",
+      "accent": "#1D4E6B"
     }
   ]
 }
