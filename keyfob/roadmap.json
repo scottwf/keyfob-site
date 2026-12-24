@@ -12,7 +12,7 @@
   {
     "title": "Search and safe copy",
     "status": "done",
-    "detail": "Find a secret fast; copied values expire from the clipboard and stay out of clipboard managers on the Mac."
+    "detail": "Find a secret fast and copy its name or value from beside it; copied values expire from the clipboard and stay out of clipboard managers on the Mac."
   },
   {
     "title": "Create and rename secrets and folders",
@@ -92,7 +92,7 @@
   {
     "title": "App Store release",
     "status": "planned",
-    "detail": "Not scheduled yet. Keyfob stays a free beta until then."
+    "detail": "Review notes, screenshots and a public listing. Free for now."
   },
   {
     "title": "AutoFill credential provider",

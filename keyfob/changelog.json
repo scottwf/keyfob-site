@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.0 (29)",
+    "date": "2026-12-24",
+    "title": "Copy and reveal, right where you need them",
+    "notes": [
+      "A copy button now sits next to the secret's name.",
+      "Reveal and Copy are now small eye and copy buttons on the same row as the hidden value, in place of the two large buttons. Face ID or Touch ID, the 30 second auto-hide and the 60 second clipboard clearing work as before.",
+      "Mac: the menu bar popover's detail view matches, and its keyboard shortcuts are unchanged."
+    ]
+  },
+  {
     "version": "1.0 (20)",
     "date": "2026-12-21",
     "title": "No sign-in prompt until you open Keyfob (Mac)",
