@@ -90,6 +90,11 @@
     "detail": "Arrow keys to choose, Right for details, Left to go back, Return to copy, plus the Open Keyfob button and menu in the header."
   },
   {
+    "title": "Floating quick search",
+    "status": "done",
+    "detail": "A centred search panel on the Mac with recent and most used secrets, env: and project: filters, and a choice of when copied values clear."
+  },
+  {
     "title": "App Store release",
     "status": "planned",
     "detail": "Review notes, screenshots and a public listing. Free for now."

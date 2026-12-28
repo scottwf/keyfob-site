@@ -1,5 +1,17 @@
 [
   {
+    "version": "1.0 (30)",
+    "date": "2026-12-28",
+    "title": "Floating quick search, recents and filters, and your own clipboard timing",
+    "notes": [
+      "Mac: the shortcut now opens a floating search panel in the middle of the screen, on any Space. Return copies and closes it. Prefer the menu bar popover? Choose it in Settings.",
+      "With nothing typed, quick search lists your recent and most used secrets (names only, from the on-device history), with a coloured initial for each project and the keys shown on the selected row.",
+      "Filter as you type with env:prod or project:name.",
+      "Mac: the menu bar icon can be hidden, and you can choose how long the last search and selection are remembered.",
+      "iPhone, iPad and Mac: choose when copied secrets are cleared: 30 seconds, 1, 2 or 5 minutes, or never. The default stays 60 seconds."
+    ]
+  },
+  {
     "version": "1.0 (29)",
     "date": "2026-12-24",
     "title": "Copy and reveal, right where you need them",
