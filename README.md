@@ -50,7 +50,7 @@ All screenshots use Keyfob's built-in Demo mode with fictional sample data.
 
 | | |
 | :---: | :---: |
-| <img src="docs/screenshots/mac-7-popover.jpg" alt="Menu bar quick search"><br>Menu bar quick search | <img src="docs/screenshots/mac-1-project.jpg" alt="Project view"><br>Project view |
+| <img src="docs/screenshots/mac-7-popover.jpg" alt="Quick search panel"><br>Quick search panel | <img src="docs/screenshots/mac-1-project.jpg" alt="Project view"><br>Project view |
 | <img src="docs/screenshots/mac-2-secret.jpg" alt="Secret detail"><br>Secret detail | <img src="docs/screenshots/mac-3-new-secret.jpg" alt="New secret"><br>New secret |
 | <img src="docs/screenshots/mac-4-history.jpg" alt="History"><br>History | <img src="docs/screenshots/mac-5-stats.jpg" alt="Stats"><br>Stats |
 | <img src="docs/screenshots/mac-6-settings.jpg" alt="Settings"><br>Settings | |
