@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Apps by Scott Woods-Fehr</title>
-<meta name="description" content="Small, focused apps for iPhone, iPad and Mac.">
+<meta name="description" content="Small, focused apps for iPhone, iPad, Mac and the web.">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="keyfob/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/site.css">
@@ -30,7 +30,7 @@ a.card:hover{transform:translateY(-4px)}
 <main class="wrap">
   <section class="hero">
     <h1>Small apps, made carefully.</h1>
-    <p>Native apps for iPhone, iPad and Mac. No accounts, no tracking.</p>
+    <p>Apps for iPhone, iPad, Mac and the web.</p>
   </section>
   <section class="grid" id="apps" aria-label="Apps">
     <!-- Rendered from apps.json by the script below. This list is the no-JavaScript fallback. -->
@@ -40,6 +40,8 @@ a.card:hover{transform:translateY(-4px)}
     <a class="card glass" href="/wedo/"><img class="ic" src="assets/icons/wedo.png" alt="" width="64" height="64"><h2>WeDo</h2><p class="tag">A voice-first family chore board, a whiteboard or chalkboard on every phone, with no ads and no tracking.</p></a>
     <a class="card glass" href="/tapout/"><img class="ic" src="assets/icons/tapout.png" alt="" width="64" height="64"><h2>TapInDipOut</h2><p class="tag">Quietly signal when you're ready to leave an event — nobody knows until your group hits the threshold.</p></a>
     <a class="card glass" href="shield-core/"><img class="ic" src="shield-core/assets/logo-mark.svg" alt="" width="64" height="64"><h2>Shield Core</h2><p class="tag">Early development: anonymizes legal documents on your own server. Tested on fictional data only, not ready for real client files.</p></a>
+    <a class="card glass" href="/shownotes/"><img class="ic" src="assets/icons/shownotes.png" alt="" width="64" height="64"><h2>ShowNotes</h2><p class="tag">A companion for the TV you watch on Plex. The website is private and the phone apps are not released.</p><span class="pill">Private beta</span></a>
+    <a class="card glass" href="/savagelove/"><img class="ic" src="assets/icons/savagelove.png" alt="" width="64" height="64"><h2>Savage Love Archive</h2><p class="tag">Twenty years of advice, finally findable. Invited accounts only. Unofficial fan-made archive, not affiliated with or endorsed by the show or its producers.</p><span class="pill">Invited beta</span></a>
   </section>
 </main>
 <footer class="wrap"><p>&copy; Scott Woods-Fehr. Apps are independent and not affiliated with the products they work with.</p></footer>
@@ -57,7 +59,9 @@ fetch('apps.json').then(r=>r.json()).then(d=>{
     const pill=document.createElement('span');pill.className='pill'+(live?' live':'');pill.textContent=live?'Live':'Coming soon';
     const h=document.createElement('h2');h.textContent=a.name;
     const t=document.createElement('p');t.className='tag';t.textContent=a.tagline;
-    c.append(icon,h,t);el.append(c);
+    c.append(icon,h,t);
+    if(a.badge){pill.textContent=a.badge;pill.className='pill';c.append(pill);}
+    el.append(c);
   }
 }).catch(()=>{});
 </script>

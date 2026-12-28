@@ -1,0 +1,18 @@
+/* Promo pages (ShowNotes, Savage Love Archive). Sits on top of site.css. */
+.promo{padding-bottom:20px}
+.promo-hero{text-align:center;padding:64px 0 32px}
+.promo-hero .icon{display:block;margin:0 auto 16px;width:128px;height:128px;border-radius:29px;box-shadow:var(--shadow)}
+.promo-hero h1{font-size:clamp(2.1rem,6vw,3.4rem);margin:22px 0 12px}
+.promo-hero .lead{color:var(--muted);font-size:1.15rem;max-width:620px;margin:0 auto 20px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:20px 0}
+.fine{color:var(--muted);font-size:.9rem;max-width:620px;margin:0 auto}
+.promo h2{font-size:1.6rem;margin:56px 0 18px}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.features>div{padding:22px}
+.features h3{font-size:1.1rem}
+.features p,.panel p{margin:.4em 0 0;color:var(--muted)}
+.panel{padding:24px}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;align-items:start}
+.shots figure{margin:0;padding:12px}
+.shots img{display:block;width:100%;height:auto;border-radius:14px}
+.shots figcaption{color:var(--muted);font-size:.85rem;padding:10px 4px 0}

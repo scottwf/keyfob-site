@@ -92,6 +92,8 @@ Open http://localhost:8080/ (serve over HTTP, not `file://`, because roadmap, ch
 ### Layout
 - `index.html` hub; cards come from `apps.json` (a static copy is the no-JS fallback)
 - `assets/site.css` shared glass styles and light/dark colours
+- `shownotes/`, `savagelove/` single promo pages (shared `assets/promo.css`)
+- `wedo/`, `tapout/`, `shield-core/` the other app pages
 - `keyfob/` product page (`index.html`, `keyfob.css`, `keyfob.js`, `og.png` share image), `roadmap/`, `changelog/`, `support/`, `privacy/`
 - `keyfob/roadmap.json` items: `title`, `status` (`in-progress`, `planned`, `idea`, `done`), `detail`
 - `keyfob/changelog.json` newest first: `version`, `date`, `title`, `notes[]`
@@ -100,7 +102,7 @@ Open http://localhost:8080/ (serve over HTTP, not `file://`, because roadmap, ch
 The slug is `keyfob` in one place per concern: the folder name `keyfob/` and `"slug"` in `apps.json` (plus the static fallback card in `index.html` and the favicon link). Pages inside the folder use relative links, so to rename: `mv keyfob <new>` then update those spots (`grep -rn keyfob .`). The visible name "Keyfob" is plain text in the page titles and copy.
 
 ### Add an app
-1. Add an entry to `apps.json` (`status`: `soon` or `live`; `live` cards link to `/<slug>/`; add `icon` for an image, otherwise a coloured initial is used).
+1. Add an entry to `apps.json` (`status`: `soon` or `live`; `live` cards link to `/<slug>/`; add `icon` for an image, otherwise a coloured initial is used; add `badge` for a small status label such as "Private beta").
 2. Add the same card to the fallback list in `index.html`.
 3. For a live app, create `<slug>/index.html` (copy `keyfob/` as a starting point; it links `../assets/site.css`).
 

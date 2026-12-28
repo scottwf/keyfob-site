@@ -53,6 +53,26 @@
       "status": "live",
       "icon": "shield-core/assets/logo-mark.svg",
       "accent": "#1D4E6B"
+    },
+    {
+      "slug": "shownotes",
+      "name": "ShowNotes",
+      "tagline": "A companion for the TV you watch on Plex. The website is private and the phone apps are not released.",
+      "status": "live",
+      "badge": "Private beta",
+      "url": "/shownotes/",
+      "icon": "assets/icons/shownotes.png",
+      "accent": "#0b7570"
+    },
+    {
+      "slug": "savagelove",
+      "name": "Savage Love Archive",
+      "tagline": "Twenty years of advice, finally findable. Invited accounts only. Unofficial fan-made archive, not affiliated with or endorsed by the show or its producers.",
+      "status": "live",
+      "badge": "Invited beta",
+      "url": "/savagelove/",
+      "icon": "assets/icons/savagelove.png",
+      "accent": "#d93215"
     }
   ]
 }
