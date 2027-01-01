@@ -4,45 +4,38 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>WeDo: the family chore board</title>
-<meta name="description" content="WeDo is a voice-first family chore board that works as a whiteboard or chalkboard. Self-hosted by your family, no ads, no tracking. Currently in private testing.">
+<meta name="description" content="WeDo is a voice-first family chore board, calm and clear in light and dark. Self-hosted by your family, no ads, no tracking. Currently in private testing.">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#FFFFFF">
+<meta name="theme-color" content="#F7F7F9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1012" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://apps.woods-fehr.ca/wedo/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="WeDo: the family chore board">
-<meta property="og:description" content="WeDo is a voice-first family chore board that works as a whiteboard or chalkboard. Self-hosted by your family, no ads, no tracking. Currently in private testing.">
+<meta property="og:description" content="WeDo is a voice-first family chore board, calm and clear in light and dark. Self-hosted by your family, no ads, no tracking. Currently in private testing.">
 <meta property="og:url" content="https://apps.woods-fehr.ca/wedo/">
 <meta property="og:image" content="https://apps.woods-fehr.ca/wedo/icon-512.png">
 <meta name="twitter:card" content="summary">
-<link rel="preload" href="assets/fonts/PermanentMarker-Regular.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="assets/wedo.css">
 </head>
-<body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="pp"><path d="M-50 0C-50-34-30-56 0-56 30-56 50-34 50 0c0 6-4 9-10 9h-80c-6 0-10-3-10-9z" fill="currentColor"/><circle cy="-86" r="30" fill="currentColor"/><ellipse cx="-10" cy="-98" rx="13" ry="7" fill="#fff" opacity=".55" transform="rotate(-25 -10 -98)"/></g></defs></svg>
+<body>
 <header class="nav"><a class="brand" href="./"><img src="icon.svg" alt="" width="32" height="32">WeDo</a><span class="sp"></span><a class="l" href="support/">Support</a><a class="l" href="changelog/">Change log</a><a class="l" href="roadmap/">Roadmap</a><a class="l" href="privacy/">Privacy</a><a class="l" href="../">All apps</a></header>
 <main>
 <section class="wrap hero">
   <div>
     <h1>The family chore board that <span class="hl">listens.</span></h1>
-    <p class="lead">WeDo is a chore board for the whole family. Say what needs doing, tick it off when it's done, and watch the weekly scoreboard fill up. It looks like a clean whiteboard on the fridge, written with markers, or a chalkboard if you prefer.</p>
-    <div class="crew" aria-label="Four family members, each with their own colour"><svg viewBox="-55 -125 110 140" aria-hidden="true"><use href="#pp" style="color:#2F86E0"/></svg><svg viewBox="-55 -125 110 140" aria-hidden="true"><use href="#pp" style="color:#EE4F8C"/></svg><svg viewBox="-55 -125 110 140" aria-hidden="true"><use href="#pp" style="color:#F7C21F"/></svg><svg viewBox="-55 -125 110 140" aria-hidden="true"><use href="#pp" style="color:#33B24A"/></svg></div>
+    <p class="lead">WeDo is a chore board for the whole family. Say what needs doing, tick it off when it's done, and watch the weekly scoreboard fill up. Big, clear type, and it follows your phone into dark mode.</p>
     <p><a class="btn primary" aria-disabled="true">In private testing</a> <a class="btn" href="#features">See what it does</a></p>
     <p class="fine">WeDo is not on the App Store yet. It is being tested by one family. Self-hosted by your family, no ads, no tracking.</p>
   </div>
-  <figure>
-    <img class="badge" src="assets/brand/wedo-icon-large.png" width="360" height="360" alt="The WeDo icon: a hand-drawn marker W with four little people in blue, pink, yellow and green, and WeDo written beneath">
-  </figure>
-</section>
-
-<section class="wrap">
-  <div class="board"><img class="badge" src="assets/brand/wedo-badge.png" width="1200" height="525" alt="WeDo, Whiteboard Family To-Do App, on a whiteboard with three coloured checkboxes"></div>
+  <figure><picture><source srcset="assets/today-dark.png" media="(prefers-color-scheme: dark)"><img src="assets/today-light.png" width="270" height="587" alt="The WeDo Today screen: each person\u2019s jobs under their name, with a round check circle for each"></picture></figure>
 </section>
 
 <section class="wrap">
   <div class="shots" style="grid-template-columns:minmax(0,17rem) 1fr;align-items:center">
-    <figure><img class="shot" src="assets/app-today-real-white.png" width="270" height="587" alt="The WeDo Today screen on a whiteboard background, listing chores with each person's marker colour"><figcaption>From the app.</figcaption></figure>
-    <div><h2 style="margin-top:0">Everyone gets a colour</h2><p class="lead">Each family member is a little person in their own colour. It follows them from the task list to the weekly scoreboard to the picker where you choose who does what.</p></div>
+    <figure><img class="badge" src="assets/brand/wedo-icon-large.png" width="270" height="270" alt="The WeDo icon: a W with four little people in blue, pink, yellow and green"></figure>
+    <div><h2 style="margin-top:0">Everyone gets a colour</h2><p class="lead">Each family member has their own colour. It follows them from the task list to the weekly scoreboard to the picker where you choose who does what.</p></div>
   </div>
 </section>
 
@@ -50,7 +43,7 @@
   <h2>What it does</h2>
   <div class="grid">
     <div class="card"><h3>Voice first</h3><p>Add and complete chores by speaking. Speech recognition runs on the device, so your voice is not sent anywhere to be transcribed.</p></div>
-    <div class="card"><h3>Whiteboard or chalkboard</h3><p>Pick the look the family likes. Marker-style handwriting either way, with colours chosen to stay readable.</p></div>
+    <div class="card"><h3>Light and dark</h3><p>Follow the phone, or pick light or dark. Colours are chosen to stay readable in both.</p></div>
     <div class="card"><h3>Together, either, each</h3><p>A task can be done <b>together</b>, by <b>either</b> of you (first one to do it counts), or by <b>each</b> person separately.</p></div>
     <div class="card"><h3>Points and a weekly scoreboard</h3><p>Chores earn points. A friendly scoreboard resets each week so everyone gets a fresh start.</p></div>
     <div class="card"><h3>NFC tags</h3><p>Stick a tag on the dishwasher or the bin. Tap your phone to it to mark that chore done.</p></div>
@@ -67,18 +60,14 @@
 <section class="wrap">
   <h2>From the app</h2>
   <div class="shots">
-    <figure><img class="shot" src="assets/app-family-setup-white.png" width="270" height="587" alt="WeDo first-run screen: who else is in your family, with coloured people and invite buttons"><figcaption>Set up the family and invite everyone.</figcaption></figure>
-    <figure><img class="shot" src="assets/app-chores-white.png" width="270" height="587" alt="WeDo common chores picker"><figcaption>Pick common chores to start with.</figcaption></figure>
-    <figure><img class="shot" src="assets/app-week-chalk.png" width="270" height="587" alt="WeDo This week screen on the chalkboard look with points for each person"><figcaption>This week, in chalkboard style.</figcaption></figure>
-    <figure><img class="shot" src="assets/app-reports-white.png" width="270" height="587" alt="WeDo settings for morning and after-school reports"><figcaption>Morning and after-school reports.</figcaption></figure>
+    <figure><picture><source srcset="assets/chores-picker-dark.png" media="(prefers-color-scheme: dark)"><img src="assets/chores-picker-light.png" width="270" height="587" alt="WeDo common chores, ready to tick and add"></picture><figcaption>Pick common chores to start with.</figcaption></figure>
+    <figure><picture><source srcset="assets/week-dark.png" media="(prefers-color-scheme: dark)"><img src="assets/week-light.png" width="270" height="587" alt="WeDo This week screen with points for each person"></picture><figcaption>This week, at a glance.</figcaption></figure>
+    <figure><picture><source srcset="assets/settings-dark.png" media="(prefers-color-scheme: dark)"><img src="assets/settings-light.png" width="270" height="587" alt="WeDo settings in clear groups"></picture><figcaption>Settings in clear groups.</figcaption></figure>
+    <figure><picture><source srcset="assets/onboarding-dark.png" media="(prefers-color-scheme: dark)"><img src="assets/onboarding-light.png" width="270" height="587" alt="WeDo welcome screen"></picture><figcaption>A short first run.</figcaption></figure>
   </div>
-  <h2>Also on the Mac</h2>
-  <p>A real Mac app with the same family and the same boards: a full-screen wall view for a spare display, the number of open jobs in the menu bar, and keyboard shortcuts. In private testing alongside the iPhone app.</p>
-  <figure><img class="shot" style="width:100%;height:auto" src="assets/app-mac-board-white.png" width="1280" height="783" alt="WeDo on a Mac: the wall board with a column for each person and one for jobs up for grabs, shown with sample data"><figcaption>The board on a Mac, with sample data.</figcaption></figure>
-  <h2>Still an idea</h2>
-  <div class="shots">
-    <figure><img class="shot" src="assets/board-white.png" width="540" height="405" alt="Concept mockup of the family board on a larger screen"><figcaption>A web board for a wall tablet. Concept preview, not built yet.</figcaption></figure>
-  </div>
+  <h2>On the fridge tablet</h2>
+  <p>A sideways board with a column for each person and one for jobs up for grabs.</p>
+  <figure class="wide"><picture><source srcset="assets/board-dark.png" media="(prefers-color-scheme: dark)"><img src="assets/board-light.png" width="874" height="402" alt="WeDo kitchen board with a column for each person, shown with sample data"></picture><figcaption>The kitchen board, with sample data.</figcaption></figure>
 </section>
 
 <section class="wrap">

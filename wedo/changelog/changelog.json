@@ -121,7 +121,7 @@
             }
           ],
           "title": "A look called Glass",
-          "text": "Quiet, large type, round check circles. Whiteboard and chalkboard stay."
+          "text": "Quiet, large type, round check circles."
         },
         {
           "tags": [
@@ -336,7 +336,7 @@
             }
           ],
           "title": "New look",
-          "text": "New icon, whiteboard look with person avatars and thick marker check marks."
+          "text": "New icon and a refreshed look with a figure for each person."
         }
       ]
     },
@@ -384,7 +384,7 @@
             }
           ],
           "title": "The real app",
-          "text": "Join by QR code, sync, offline queue, push with a **Done** button, NFC tags, voice to task, whiteboard and chalkboard looks."
+          "text": "Join by QR code, sync, offline queue, push with a **Done** button, NFC tags, voice to task."
         }
       ]
     },
