@@ -2,6 +2,60 @@
   "updated": "2027-01-01",
   "releases": [
     {
+      "build": 202701011350,
+      "version": "0.9.0",
+      "date": "2027-01-01",
+      "status": "In Testing",
+      "summary": "One look for everyone, in light and dark. Not yet checked on a real phone. iPhone only.",
+      "changes": [
+        {
+          "tags": [
+            {
+              "kind": "improved",
+              "label": "Improved"
+            }
+          ],
+          "title": "One calm look",
+          "text": "WeDo now has a single look, called Glass. Anyone who had another one is moved to it."
+        },
+        {
+          "tags": [
+            {
+              "kind": "improved",
+              "label": "Improved"
+            }
+          ],
+          "title": "Appearance",
+          "text": "Choose **System**, **Light** or **Dark** under **Settings**, **Appearance**."
+        },
+        {
+          "tags": [
+            {
+              "kind": "improved",
+              "label": "Improved"
+            }
+          ],
+          "title": "Points bars",
+          "text": "Points this week show as a simple bar."
+        },
+        {
+          "tags": [
+            {
+              "kind": "fixed",
+              "label": "Fixed"
+            }
+          ],
+          "title": "Kitchen board on a phone",
+          "text": "Task titles no longer break into single letters, and names fit in the starter chore list."
+        }
+      ],
+      "toTest": [
+        "Open **Settings**, **Appearance** and try **System**, **Light** and **Dark**.",
+        "Look through **Today**, **Chores**, **Week** and the kitchen board in light and dark: everything should be easy to read.",
+        "Swipe a task left, then tap one: the swipe opens **Who does it?**, the tap ticks it."
+      ]
+    },
+    {
       "build": 202701011048,
       "version": "0.8.1",
       "date": "2027-01-01",
