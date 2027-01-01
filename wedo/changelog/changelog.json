@@ -1,0 +1,411 @@
+{
+  "updated": "2027-01-01",
+  "releases": [
+    {
+      "build": 202701011048,
+      "version": "0.8.1",
+      "date": "2027-01-01",
+      "status": "In Testing",
+      "summary": "A fix for swiping tasks. Not yet checked on a real phone. iPhone only.",
+      "changes": [
+        {
+          "tags": [
+            {
+              "kind": "fixed",
+              "label": "Fixed"
+            }
+          ],
+          "title": "Swiping no longer ticks a task",
+          "text": "Swiping a task left to change who does it no longer ticks it off by mistake."
+        }
+      ],
+      "toTest": [
+        "On **Today**, swipe a task left: **Who does it?** should open and the task should stay unticked.",
+        "Tap a task: it should tick, with **Undo** at the bottom."
+      ]
+    },
+    {
+      "build": 202612312119,
+      "version": "0.8.0",
+      "date": "2026-12-31",
+      "status": "In Testing",
+      "summary": "Get ready to use WeDo for real. Update every phone before clearing test data, or older ones keep showing old tasks. iPhone only.",
+      "changes": [
+        {
+          "tags": [
+            {
+              "kind": "new",
+              "label": "New"
+            }
+          ],
+          "title": "No-school dates",
+          "text": "Parents can set no-school dates: no after-school report and no keep-reminding nags on those days."
+        },
+        {
+          "tags": [
+            {
+              "kind": "new",
+              "label": "New"
+            }
+          ],
+          "title": "A fresh start",
+          "text": "Parents can clear test tasks and stats before starting for real, keeping the family and their phones."
+        },
+        {
+          "tags": [
+            {
+              "kind": "improved",
+              "label": "Improved"
+            }
+          ],
+          "title": "Common chores",
+          "text": "Adding common chores now shows which ones you already have."
+        }
+      ],
+      "toTest": [
+        "Add no-school dates under **Settings**, **Reports and reminders**.",
+        "Open the developer menu from **Troubleshooting** and send a test push."
+      ]
+    },
+    {
+      "build": 202612310717,
+      "version": "0.7.1",
+      "date": "2026-12-31",
+      "status": "In Testing",
+      "summary": "Easier to change who does what. iPhone only.",
+      "changes": [
+        {
+          "tags": [
+            {
+              "kind": "improved",
+              "label": "Improved"
+            }
+          ],
+          "title": "Change who does a task",
+          "text": "Parents can give a task to someone else in one tap, from Today or from the task: one person, everyone, either one, or together."
+        },
+        {
+          "tags": [
+            {
+              "kind": "new",
+              "label": "New"
+            }
+          ],
+          "title": "Claim and hand back",
+          "text": "Kids can take an \"either one\" task and hand it back."
+        },
+        {
+          "tags": [
+            {
+              "kind": "improved",
+              "label": "Improved"
+            }
+          ],
+          "title": "Settings redone",
+          "text": "Clear groups, one screen per subject, and help and privacy links."
+        }
+      ]
+    },
+    {
+      "build": 202612300832,
+      "version": "0.7.0",
+      "date": "2026-12-30",
+      "status": "In Testing",
+      "summary": "A new look, Live Activity and urgent tasks. iPhone only.",
+      "changes": [
+        {
+          "tags": [
+            {
+              "kind": "new",
+              "label": "New"
+            }
+          ],
+          "title": "A look called Glass",
+          "text": "Quiet, large type, round check circles. Whiteboard and chalkboard stay."
+        },
+        {
+          "tags": [
+            {
+              "kind": "new",
+              "label": "New"
+            }
+          ],
+          "title": "Live Activity",
+          "text": "Your next job and how many are left, on the Lock Screen and in the Dynamic Island, with a **Done** button."
+        },
+        {
+          "tags": [
+            {
+              "kind": "new",
+              "label": "New"
+            }
+          ],
+          "title": "Urgent tasks",
+          "text": "Parents can mark a task urgent, and have it keep reminding until it is done, within set hours and with a daily limit."
+        }
+      ]
+    },
+    {
+      "build": 202612291430,
+      "version": "0.6.0",
+      "date": "2026-12-29",
+      "status": "In Testing",
+      "summary": "Rules: one job leads to the next. iPhone only.",
+      "changes": [
+        {
+          "tags": [
+            {
+              "kind": "new",
+              "label": "New"
+            }
+          ],
+          "title": "Rules",
+          "text": "When a job is done, wait, then add the next one. Parents set rules up in **Settings**."
+        },
+        {
+          "tags": [
+            {
+              "kind": "new",
+              "label": "New"
+            }
+          ],
+          "title": "Dishwasher rule",
+          "text": "A ready-made reminder to unload it 3 hours after it was loaded."
+        },
+        {
+          "tags": [
+            {
+              "kind": "new",
+              "label": "New"
+            }
+          ],
+          "title": "Say it out loud",
+          "text": "\"When the dishwasher is loaded, remind us to unload it in 3 hours.\""
+        }
+      ]
+    },
+    {
+      "build": 202612261337,
+      "version": "0.5.0",
+      "date": "2026-12-26",
+      "status": "In Testing",
+      "summary": "WeDo for Mac. Mac only.",
+      "changes": [
+        {
+          "tags": [
+            {
+              "kind": "new",
+              "label": "New"
+            }
+          ],
+          "title": "A Mac app",
+          "text": "Sidebar, a wall-board view that goes full screen, open jobs in the menu bar, keyboard shortcuts and notifications with a **Done** button."
+        },
+        {
+          "tags": [
+            {
+              "kind": "new",
+              "label": "New"
+            }
+          ],
+          "title": "Join and manage",
+          "text": "Join with an invite link. Parents can add and edit tasks, manage the family and show a large invite QR code."
+        }
+      ]
+    },
+    {
+      "build": 202612221426,
+      "version": "0.4.0",
+      "date": "2026-12-22",
+      "status": "In Testing",
+      "summary": "Family setup, stats and reports. iPhone only.",
+      "changes": [
+        {
+          "tags": [
+            {
+              "kind": "new",
+              "label": "New"
+            }
+          ],
+          "title": "Set up your family",
+          "text": "The first parent enters a setup code, then adds everyone. Invite people with a QR code or a link that works once and lasts 24 hours."
+        },
+        {
+          "tags": [
+            {
+              "kind": "new",
+              "label": "New"
+            }
+          ],
+          "title": "Guided first run",
+          "text": "Who you are, the family, common chores, a short tour and a practice job."
+        },
+        {
+          "tags": [
+            {
+              "kind": "new",
+              "label": "New"
+            }
+          ],
+          "title": "Starter chores",
+          "text": "14 common family chores to add in one go."
+        },
+        {
+          "tags": [
+            {
+              "kind": "new",
+              "label": "New"
+            }
+          ],
+          "title": "Settings for parents",
+          "text": "Family colours, invites, removing a person (history is kept), report times and school days."
+        },
+        {
+          "tags": [
+            {
+              "kind": "new",
+              "label": "New"
+            }
+          ],
+          "title": "Week tab",
+          "text": "Points, streaks and the most-done and most-overdue chores."
+        },
+        {
+          "tags": [
+            {
+              "kind": "new",
+              "label": "New"
+            }
+          ],
+          "title": "Reports",
+          "text": "Morning and after-school reports, silent when there is nothing to say. Kids get at most 2 notifications a day."
+        },
+        {
+          "tags": [
+            {
+              "kind": "improved",
+              "label": "Improved"
+            }
+          ],
+          "title": "Tasks",
+          "text": "Notes on tasks, edit and delete for parents, 5 minutes to undo for kids."
+        },
+        {
+          "tags": [
+            {
+              "kind": "new",
+              "label": "New"
+            }
+          ],
+          "title": "Launch screen",
+          "text": "The W is drawn on the board, then the four people step on."
+        }
+      ]
+    },
+    {
+      "build": 202612201735,
+      "version": "0.3.2",
+      "date": "2026-12-20",
+      "status": "In Testing",
+      "summary": "A small layout fix. iPhone only.",
+      "changes": [
+        {
+          "tags": [
+            {
+              "kind": "fixed",
+              "label": "Fixed"
+            }
+          ],
+          "title": "Last task no longer covered",
+          "text": "The + and mic buttons sit in their own bar. Icon and brand images fixed."
+        }
+      ]
+    },
+    {
+      "build": 202612201122,
+      "version": "0.3.1",
+      "date": "2026-12-20",
+      "status": "In Testing",
+      "summary": "A brand refresh. iPhone only.",
+      "changes": [
+        {
+          "tags": [
+            {
+              "kind": "improved",
+              "label": "Improved"
+            }
+          ],
+          "title": "New look",
+          "text": "New icon, whiteboard look with person avatars and thick marker check marks."
+        }
+      ]
+    },
+    {
+      "build": 202612191838,
+      "version": "0.3.0",
+      "date": "2026-12-19",
+      "status": "In Testing",
+      "summary": "Richer tasks and repeating chores. iPhone only.",
+      "changes": [
+        {
+          "tags": [
+            {
+              "kind": "new",
+              "label": "New"
+            }
+          ],
+          "title": "More about each task",
+          "text": "Sizes (1, 2 or 3 points), due dates, together / either / each, helpers and checklist steps."
+        },
+        {
+          "tags": [
+            {
+              "kind": "new",
+              "label": "New"
+            }
+          ],
+          "title": "Repeating chores",
+          "text": "Saved chores that repeat on a schedule, weekly points and a board-cleared streak."
+        }
+      ]
+    },
+    {
+      "build": 202612191626,
+      "version": "0.2.0",
+      "date": "2026-12-19",
+      "status": "In Testing",
+      "summary": "The first real app. iPhone only.",
+      "changes": [
+        {
+          "tags": [
+            {
+              "kind": "new",
+              "label": "New"
+            }
+          ],
+          "title": "The real app",
+          "text": "Join by QR code, sync, offline queue, push with a **Done** button, NFC tags, voice to task, whiteboard and chalkboard looks."
+        }
+      ]
+    },
+    {
+      "build": 2612190817,
+      "version": "0.1.0",
+      "date": "2026-12-19",
+      "status": "In Testing",
+      "summary": "An early experiment. iPhone only.",
+      "changes": [
+        {
+          "tags": [
+            {
+              "kind": "new",
+              "label": "New"
+            }
+          ],
+          "title": "First try",
+          "text": "One rule (load the dishwasher, then empty it 3 hours later), plus push and NFC checks."
+        }
+      ]
+    }
+  ]
+}

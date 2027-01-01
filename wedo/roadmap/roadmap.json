@@ -1,0 +1,119 @@
+{
+  "updated": "2027-01-01",
+  "stages": [
+    {
+      "id": "in-development",
+      "title": "In development",
+      "items": [
+        {
+          "id": "everyday-use",
+          "title": "Ready for everyday family use",
+          "summary": "Setting up the real chore list and checking reminders, reports and the Live Activity on real phones, then fixing what the family finds.",
+          "area": "Getting started",
+          "platforms": [
+            "iPhone"
+          ]
+        },
+        {
+          "id": "whole-family",
+          "title": "Testing with the whole family",
+          "summary": "Getting everyone who does chores onto the test version.",
+          "area": "Getting started",
+          "platforms": [
+            "iPhone"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "up-next",
+      "title": "Up next",
+      "items": [
+        {
+          "id": "wall-board",
+          "title": "Wall-tablet board",
+          "summary": "A web page for a tablet on the wall, showing today's chores for everyone.",
+          "area": "Display",
+          "platforms": [
+            "Web"
+          ]
+        },
+        {
+          "id": "mac-catch-up",
+          "title": "Mac app up to date",
+          "summary": "Bring the newer iPhone features to the Mac app.",
+          "area": "Apps",
+          "platforms": [
+            "Mac"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "planned",
+      "title": "Planned",
+      "items": [
+        {
+          "id": "calendar-feeds",
+          "title": "Calendar feeds",
+          "summary": "Recycling and bin days appear as chores from a calendar.",
+          "area": "Automation",
+          "platforms": [
+            "iPhone"
+          ]
+        },
+        {
+          "id": "weather",
+          "title": "Weather triggers",
+          "summary": "When it snows, shoveling shows up.",
+          "area": "Automation",
+          "platforms": [
+            "iPhone"
+          ]
+        },
+        {
+          "id": "checklists",
+          "title": "Checklists and templates",
+          "summary": "Reusable lists for bigger jobs.",
+          "area": "Chores",
+          "platforms": [
+            "iPhone"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exploring",
+      "title": "Exploring",
+      "items": [
+        {
+          "id": "ai-gateway",
+          "title": "AI with your own keys",
+          "summary": "An optional helper that uses an AI service your family chooses and pays for.",
+          "area": "Automation",
+          "platforms": [
+            "iPhone"
+          ]
+        },
+        {
+          "id": "critical-alerts",
+          "title": "Critical Alerts",
+          "summary": "Reminders that break through silent mode, only if Apple approves it.",
+          "area": "Notifications",
+          "platforms": [
+            "iPhone"
+          ]
+        },
+        {
+          "id": "app-store",
+          "title": "App Store release",
+          "summary": "Making WeDo available beyond private testing.",
+          "area": "Apps",
+          "platforms": [
+            "iPhone"
+          ]
+        }
+      ]
+    }
+  ]
+}
